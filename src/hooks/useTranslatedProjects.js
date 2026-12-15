@@ -23,7 +23,11 @@ export const useTranslatedProjects = () => {
     return {
       ...project,
       title: t(`projectData.${category}.${slug}.title`, project.title),
-      description: t(`projectData.${category}.${slug}.description`, project.description)
+      description: t(`projectData.${category}.${slug}.description`, project.description),
+      ...(project.featured && {
+        kicker: t(`projectData.${category}.${slug}.kicker`, ''),
+        moreLabel: t(`projectData.${category}.${slug}.more`, '')
+      })
     };
   };
 

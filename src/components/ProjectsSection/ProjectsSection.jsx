@@ -136,6 +136,52 @@ const ProjectsSection = (
                     // Bestimme das erste Bild
                     const firstImage = project.image || (project.media && project.media.find(m => m.type === 'image')?.src);
                     
+                    if (project.featured) {
+                        return (
+                        <Col
+                            key={index}
+                            xs={12}
+                            className={`project-col scroll-fade-up-stagger ${projectsVisible ? 'visible' : ''}`}
+                        >
+                            <Card className="project-card project-card-featured mb-2 hover-effect">
+                                <div className="project-card-media">
+                                    {firstImage && (
+                                        <img
+                                            src={firstImage}
+                                            alt={project.title}
+                                            onClick={() => handleImageClick(project, 0)}
+                                        />
+                                    )}
+                                </div>
+                                <Card.Body>
+                                    {project.kicker && <span className="project-kicker">{project.kicker}</span>}
+                                    <Card.Title>{project.title}</Card.Title>
+                                    <Card.Text className="project-description">{project.description}</Card.Text>
+                                    {project.media && project.media.length > 1 && (
+                                        <div className="project-featured-thumbs">
+                                            {project.media.slice(1).map((m, i) => (
+                                                <button
+                                                    type="button"
+                                                    key={i}
+                                                    onClick={() => handleImageClick(project, i + 1)}
+                                                    aria-label={`${project.title} ${i + 2}`}
+                                                >
+                                                    <img src={m.src} alt="" />
+                                                </button>
+                                            ))}
+                                        </div>
+                                    )}
+                                    {project.moreLabel && (
+                                        <button type="button" className="project-featured-more" onClick={() => handleImageClick(project, 1)}>
+                                            {project.moreLabel}
+                                        </button>
+                                    )}
+                                </Card.Body>
+                            </Card>
+                        </Col>
+                        );
+                    }
+
                     return (
                     <Col 
                         key={index} 

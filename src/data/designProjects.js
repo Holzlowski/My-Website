@@ -28,12 +28,22 @@ import TacoTuesday from '../assets/images/digitalArt/TacoTuesday.jpg';
 
 
 import FussballBuch from '../assets/images/digitalArt/FussballBuch.webp';
+import FussballBuchSeite1 from '../assets/images/digitalArt/FussballBuch-Doppelseite1.webp';
+import FussballBuchSeite2 from '../assets/images/digitalArt/FussballBuch-Doppelseite2.webp';
+import FussballBuchSeite3 from '../assets/images/digitalArt/FussballBuch-Doppelseite3.webp';
 
 export const designProjects = [
     {
         title: "Mit Volldampf durch die Ligen",
         description: "Buchsatz für ein Fußball-Chronikbuch.",
-        image: FussballBuch
+        featured: true,
+        image: FussballBuch,
+        media: [
+            { type: 'image', src: FussballBuch },
+            { type: 'image', src: FussballBuchSeite1 },
+            { type: 'image', src: FussballBuchSeite2 },
+            { type: 'image', src: FussballBuchSeite3 }
+        ]
     },
     {
         title: "Double Exposure",
