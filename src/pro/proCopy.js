@@ -41,7 +41,7 @@ const proCopy = {
       title: 'Weitere Kundenprojekte',
       lead: 'Einige meiner Arbeiten laufen unter Verschwiegenheitsvereinbarung. Deshalb hier nur das Grobe, ohne Kunden, Screenshots oder Interna.',
       items: [
-        { tag: 'Augenoptik', title: 'Konfigurator & KI-gestützte Zentrierung', text: 'Webbasierter Konfigurator für Brillengläser und ein KI-gestützter Ablauf, der Messungen für die Glaszentrierung unterstützt.', stack: ['TypeScript', 'Web-Frontend', 'Computer Vision', 'PyTorch'] },
+        { tag: 'Augenoptik', title: 'Konfigurator & eigenes KI-Modell', text: 'Webbasierter Konfigurator für Brillengläser und ein selbst entwickeltes, selbst trainiertes KI-Modell, das die Glaszentrierung automatisiert.', stack: ['TypeScript', 'Web-Frontend', 'Computer Vision', 'PyTorch'] },
         { tag: 'Druck & Produktion', title: 'Automatisierung der Druckvorstufe', text: 'Automatisierte Produktionsabläufe für einen Druckdienstleister: Aufträge laufen ohne Handarbeit von der Annahme bis zur Maschine, inklusive Monitoring.', stack: ['Enfocus Switch', 'Node.js', 'REST-APIs', 'Monitoring'] },
       ],
     },
@@ -133,7 +133,7 @@ const proCopy = {
       title: 'More client work',
       lead: 'Some of my work is covered by non-disclosure agreements. So here is just the outline, without clients, screenshots or internals.',
       items: [
-        { tag: 'Eyewear', title: 'Configurator & AI-assisted centring', text: 'Web-based configurator for spectacle lenses and an AI-assisted flow that supports measurements for lens centring.', stack: ['TypeScript', 'Web frontend', 'Computer vision', 'PyTorch'] },
+        { tag: 'Eyewear', title: 'Configurator & custom AI model', text: 'Web-based configurator for spectacle lenses and an AI model I built and trained myself to automate lens centring.', stack: ['TypeScript', 'Web frontend', 'Computer vision', 'PyTorch'] },
         { tag: 'Print & production', title: 'Prepress automation', text: 'Automated production workflows for a print service provider: jobs run hands-free from intake to press, monitoring included.', stack: ['Enfocus Switch', 'Node.js', 'REST APIs', 'Monitoring'] },
       ],
     },
