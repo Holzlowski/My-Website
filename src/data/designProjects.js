@@ -27,7 +27,14 @@ import TacoTuesday from '../assets/images/digitalArt/TacoTuesday.jpg';
 
 
 
+import FussballBuch from '../assets/images/digitalArt/FussballBuch.jpg';
+
 export const designProjects = [
+    {
+        title: "Mit Volldampf durch die Ligen",
+        description: "Buchsatz für ein Fußball-Chronikbuch.",
+        image: FussballBuch
+    },
     {
         title: "Double Exposure",
         image: HolzLinks,

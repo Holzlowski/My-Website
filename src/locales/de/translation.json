@@ -7,7 +7,7 @@
     "3ddesign": "3D Design",
     "westria": "Westria",
     "proView": "Profi-Ansicht ↗",
-    "pnp": "Pen & Paper"
+    "pnp": "Nerdecke"
   },
   "hero": {
     "loading": "Bilder laden...",
@@ -33,8 +33,8 @@
     },
     "loading": "Bilder laden...",
     "pnp": {
-      "title": "Pen & Paper & Geschichten",
-      "description": "Seit Jahren leite ich Pen-&-Paper-Runden. Für jede Kampagne baue ich eine eigene Leseseite, damit die Gruppe auch zwischen den Sitzungen in der Geschichte bleibt. Daneben schreibe ich an meinem ersten Roman. Die Seiten selbst bleiben bei den Spielenden, hier gibt es einen Blick auf Gestaltung und Ideen."
+      "title": "Nerdecke",
+      "description": "Pen & Paper, Foundry-Module und Geschichten. Für jede Kampagne baue ich eine eigene Leseseite, damit die Gruppe auch zwischen den Sitzungen in der Geschichte bleibt, und für den Spieltisch eigene Module. Die Seiten selbst bleiben bei den Spielenden, hier gibt es einen Blick auf Gestaltung und Ideen."
     }
   },
   "content": {
@@ -82,6 +82,10 @@
   },
   "projectData": {
     "design": {
+      "mit-volldampf-durch-die-ligen": {
+        "title": "Mit Volldampf durch die Ligen",
+        "description": "Band III einer Chronik über 36 Jahre Fußball im Stendaler Hölzchen, rund 260 Seiten. Ich habe das Buch gesetzt und gestaltet: Masterseiten in Affinity, Zeitungsausschnitte und Fotos aufbereitet, Statistikseiten und Karten eingebunden und alles druckfertig gemacht."
+      },
       "double-exposure": {
         "title": "Double Exposure",
         "description": "Zwei Fotos, ein Motiv: Bei diesem Double-Exposure-Effekt verschmilzt ein Porträt mit einem Wald. Bei meinem Namen war das Motiv ja quasi vorgegeben. Umgesetzt in Photoshop."
@@ -326,6 +330,10 @@
       }
     },
     "pnp": {
+      "eigene-foundry-module": {
+        "title": "Eigene Foundry-Module",
+        "description": "Für unsere Runden in Foundry VTT schreibe ich eigene Module in JavaScript: einen Beschwörungs-Assistenten mit Auswahlmenü, Gestaltwandel-Tokens, Zauberanimationen mit Sound und kleine Werkzeuge für die Spielleitung. Spieleraktionen laufen dabei per Socket über die Spielleitung."
+      },
       "vier-meere-eigene-wege": {
         "title": "Vier Meere, eigene Wege",
         "description": "Die Leseseite unserer Piraten-Kampagne: Seekarte, Schiff mit Posten, Chronik und Steckbriefe der Crew, die beim Öffnen wie frisch angeschlagene Fahndungsplakate an die Wand klatschen. Jede Sitzung schreibt die Seite weiter."

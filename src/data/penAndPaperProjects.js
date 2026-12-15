@@ -6,9 +6,15 @@ import winterkoenigin from '../assets/images/penAndPaper/winterkoenigin.jpg';
 import runenherrscher from '../assets/images/penAndPaper/runenherrscher.jpg';
 import randwache from '../assets/images/digitalArt/RandwachenTruppe.jpg';
 import guteFee from '../assets/images/penAndPaper/gute-fee.jpg';
+import foundry from '../assets/images/penAndPaper/foundry-module.jpg';
 
 // Nur Key-Art und Gestaltung, keine Inhalte aus laufenden Kampagnen
 export const penAndPaperProjects = [
+    {
+        title: "Eigene Foundry-Module",
+        description: "Erweiterungen für Foundry VTT.",
+        image: foundry
+    },
     {
         title: "Vier Meere, eigene Wege",
         description: "Leseseite unserer Piraten-Kampagne.",

@@ -7,7 +7,7 @@
     "3ddesign": "3D Design",
     "westria": "Westria",
     "proView": "Professional view ↗",
-    "pnp": "Pen & Paper"
+    "pnp": "Nerd corner"
   },
   "hero": {
     "loading": "Loading images...",
@@ -33,8 +33,8 @@
     },
     "loading": "Loading images...",
     "pnp": {
-      "title": "Tabletop & Stories",
-      "description": "I have been running tabletop campaigns for years. Each campaign gets its own reader page so the group stays in the story between sessions. I am also writing my first novel. The pages themselves stay with the players; here you get a look at the design and ideas."
+      "title": "Nerd corner",
+      "description": "Tabletop RPGs, Foundry modules and stories. For every campaign I build a reader page so the group stays in the story between sessions, plus custom modules for the game table. The pages themselves stay with the players; here you get a look at the design and ideas."
     }
   },
   "content": {
@@ -82,6 +82,10 @@
   },
   "projectData": {
     "design": {
+      "mit-volldampf-durch-die-ligen": {
+        "title": "Full Steam Through the Leagues",
+        "description": "Volume III of a chronicle covering 36 years of football at Stendal’s Hölzchen stadium, around 260 pages. I typeset and designed the book: master pages in Affinity, restored newspaper clippings and photos, statistics pages and maps, all made print-ready."
+      },
       "double-exposure": {
         "title": "Double Exposure",
         "description": "Two photos, one image: in this double-exposure piece a portrait blends into a forest. With a surname like mine, the motif chose itself. Made in Photoshop."
@@ -326,6 +330,10 @@
       }
     },
     "pnp": {
+      "eigene-foundry-module": {
+        "title": "Custom Foundry modules",
+        "description": "For our games in Foundry VTT I write my own modules in JavaScript: a summoning assistant with a picker, shapeshifting tokens, spell animations with sound and small tools for the game master. Player actions are routed through the GM via sockets."
+      },
       "vier-meere-eigene-wege": {
         "title": "Four Seas, Our Own Ways",
         "description": "The reader page for our pirate campaign: sea chart, ship with crew posts, chronicle and wanted posters that slap onto the wall as you open the page. Every session extends it."

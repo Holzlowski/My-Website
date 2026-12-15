@@ -8,7 +8,7 @@ import spell from '../assets/images/programming/SpellDashboard1.jpg';
 import pwm from '../assets/images/programming/PWM1.png';
 import arkmon from '../assets/images/gameDevelopment/arkmon/kampf.jpg';
 import druck from '../assets/images/programming/Druckmanufaktur.jpg';
-import pnp from '../assets/images/programming/PnPPlaner.jpg';
+import buch from '../assets/images/digitalArt/FussballBuch.jpg';
 import fee from '../assets/images/penAndPaper/gute-fee.jpg';
 import opBanner from '../assets/images/penAndPaper/op-banner.jpg';
 import winter from '../assets/images/penAndPaper/winterkoenigin.jpg';
@@ -17,7 +17,7 @@ import randwache from '../assets/images/digitalArt/RandwachenTruppe.jpg';
 import './ProHome.css';
 
 const MAIL = 'holzlowski@gmail.com';
-const workImages = [spell, pwm, arkmon, druck, pnp, fee];
+const workImages = [spell, pwm, arkmon, druck, buch, fee];
 const looks = [opBanner, winter, runen, randwache];
 const stack = ['TypeScript', 'Angular', 'React', 'Node.js', 'Firebase', 'Unity · C#', 'PyTorch', 'Figma', 'Blender'];
 

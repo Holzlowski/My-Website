@@ -12,7 +12,7 @@ export default function PenAndPaperPage() {
     <>
       <section className="pnp-wall" style={{ backgroundImage: `url(${opBanner})` }}>
         <div className="pnp-wall-inner">
-          <p className="pnp-wall-kicker">{en ? 'From the reader page of a One Piece campaign' : 'Aus der Leseseite einer One-Piece-Kampagne'}</p>
+          <p className="pnp-wall-kicker">{en ? 'Nerd corner · from the reader page of a One Piece campaign' : 'Nerdecke · aus der Leseseite einer One-Piece-Kampagne'}</p>
           <CrewPosters replayLabel={en ? 'Slap them up again' : 'Nochmal anschlagen'} />
         </div>
       </section>
