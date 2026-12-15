@@ -47,5 +47,8 @@
   },
   "devDependencies": {
     "gh-pages": "^6.3.0"
+  },
+  "overrides": {
+    "typescript": "^5.9.3"
   }
 }

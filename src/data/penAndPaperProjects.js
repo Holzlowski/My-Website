@@ -1,10 +1,10 @@
 import opBanner from '../assets/images/penAndPaper/op-banner.jpg';
-import opSchiff from '../assets/images/penAndPaper/op-schiff.jpg';
-import opKarte from '../assets/images/penAndPaper/op-karte.jpg';
+import opSchiff from '../assets/images/penAndPaper/op-schiff.webp';
+import opKarte from '../assets/images/penAndPaper/op-karte.webp';
 import opEastBlue from '../assets/images/penAndPaper/op-east-blue.jpg';
-import winterkoenigin from '../assets/images/penAndPaper/winterkoenigin.jpg';
-import runenherrscher from '../assets/images/penAndPaper/runenherrscher.jpg';
-import randwache from '../assets/images/digitalArt/RandwachenTruppe.jpg';
+import winterkoenigin from '../assets/images/penAndPaper/winterkoenigin.webp';
+import runenherrscher from '../assets/images/penAndPaper/runenherrscher.webp';
+import randwache from '../assets/images/digitalArt/RandwachenTruppe.webp';
 import guteFee from '../assets/images/penAndPaper/gute-fee.jpg';
 import foundry from '../assets/images/penAndPaper/foundry-module.jpg';
 

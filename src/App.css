@@ -78,3 +78,8 @@ html {
         margin-bottom: 20px;
     }
 }
+
+/* Impressum/Datenschutz-Links der persönlichen Seite */
+.personal-legal { display: flex; justify-content: center; gap: 24px; padding: 28px 16px 36px; font-size: .85rem; }
+.personal-legal a { color: inherit; opacity: .7; text-decoration: none; }
+.personal-legal a:hover { opacity: 1; text-decoration: underline; }

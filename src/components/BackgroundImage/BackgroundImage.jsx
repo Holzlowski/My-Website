@@ -1,5 +1,5 @@
 import React from 'react';
-import backgroundImg from '../../assets/images/Wald2.png';
+import backgroundImg from '../../assets/images/Wald2.webp';
 import './BackgroundImage.css';
 
 const BackgroundImage = () => {

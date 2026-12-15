@@ -1,8 +1,8 @@
 import React from 'react';
-import avatarImage from '../../assets/images/Träumer.png';
+import avatarImage from '../../assets/images/Träumer.webp';
 import karte1 from '../../assets/images/skillkarten/Wüstensand.jpg';
-import karte2 from '../../assets/images/skillkarten/Alchemielabor.jpg';
-import karte3 from '../../assets/images/skillkarten/Äpfel3D.jpg';
+import karte2 from '../../assets/images/skillkarten/Alchemielabor.webp';
+import karte3 from '../../assets/images/skillkarten/Äpfel3D.webp';
 import karte4 from '../../assets/images/skillkarten/GravityPlanet.jpg';
 import karte5 from '../../assets/images/skillkarten/Programmieren.jpg';
 import './HeroSection.css';

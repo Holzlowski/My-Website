@@ -1,17 +1,17 @@
-import Arkmon_partnerwahl from '../assets/images/gameDevelopment/arkmon/partnerwahl.jpg';
-import Arkmon_burg from '../assets/images/gameDevelopment/arkmon/burg.jpg';
+import Arkmon_partnerwahl from '../assets/images/gameDevelopment/arkmon/partnerwahl.webp';
+import Arkmon_burg from '../assets/images/gameDevelopment/arkmon/burg.webp';
 import Arkmon_beschwoerung from '../assets/images/gameDevelopment/arkmon/beschwoerung.jpg';
 import Arkmon_arkanmeisterin from '../assets/images/gameDevelopment/arkmon/arkanmeisterin.jpg';
 import Arkmon_hauptmenue from '../assets/images/gameDevelopment/arkmon/hauptmenue.jpg';
 import Animals from '../assets/images/gameDevelopment/Animals.jpg';
 import Arkmon from '../assets/images/gameDevelopment/Arkmon Logo.jpg';
-import CouldItBeMoreUnreal from '../assets/images/gameDevelopment/CouldItBeMoreUnreal.jpg';
+import CouldItBeMoreUnreal from '../assets/images/gameDevelopment/CouldItBeMoreUnreal.webp';
 import DwarfDiggerLogo from '../assets/images/gameDevelopment/DwarfDiggerLogo.jpg';
 import DwarfDiggerPicture from '../assets/images/gameDevelopment/DwarfDigger.jpg';
 import EscapeThePandemic from '../assets/images/gameDevelopment/EscapeThePandemic.jpg';
 import GravityGalaxy from '../assets/images/gameDevelopment/GravityGalaxy.jpg';
-import HungryGames from '../assets/images/gameDevelopment/HungryGames.jpg';
-import MyFirstRPG from '../assets/images/gameDevelopment/MyFirstRPG.jpg';
+import HungryGames from '../assets/images/gameDevelopment/HungryGames.webp';
+import MyFirstRPG from '../assets/images/gameDevelopment/MyFirstRPG.webp';
 import TankRaider from '../assets/images/gameDevelopment/TankRaider.jpg';
 
 export const gameDevelopmentProjects = [

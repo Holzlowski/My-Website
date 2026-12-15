@@ -61,19 +61,6 @@ const proCopy = {
       ],
       note: 'Ausschnitt aus der Crew-Seite einer One-Piece-Kampagne: Neue Steckbriefe klatschen an die Wand, sobald man hinscrollt. Handlung und Inhalte der laufenden Runden bleiben bei den Spielenden.',
       showcase: { replay: 'Nochmal anschlagen', looks: 'Jede Kampagne bekommt ihren eigenen Look', more: 'Alle Leseseiten ansehen →' },
-      demo: {
-        title: 'Die Glocke von Nebelfurt',
-        chapter: 'Kapitel 3',
-        tabs: ['Geschichte', 'Figuren', 'Register', 'Netz'],
-        scenes: [
-          { t: 'Ankunft im Nebel', unread: false },
-          { t: 'Das schweigende Dorf', unread: false },
-          { t: 'Eine Glocke ohne Klöppel', unread: true },
-          { t: 'Wer läutet um Mitternacht?', unread: true },
-        ],
-        newLabel: 'neu',
-        excerpt: 'Der Turm war älter als das Dorf, das ihn umgab. Und doch hing dort oben eine Glocke, die niemand je hatte läuten hören …',
-      },
     },
     process: {
       title: 'So arbeiten wir zusammen',
@@ -153,19 +140,6 @@ const proCopy = {
       ],
       note: 'Taken from the crew page of a One Piece campaign: new wanted posters slap onto the wall as you scroll to them. Plot and contents of the running campaigns stay with the players.',
       showcase: { replay: 'Slap them up again', looks: 'Every campaign gets its own look', more: 'See all reader pages →' },
-      demo: {
-        title: 'The Bell of Mistford',
-        chapter: 'Chapter 3',
-        tabs: ['Story', 'Characters', 'Index', 'Web'],
-        scenes: [
-          { t: 'Arrival in the mist', unread: false },
-          { t: 'The silent village', unread: false },
-          { t: 'A bell without a clapper', unread: true },
-          { t: 'Who rings at midnight?', unread: true },
-        ],
-        newLabel: 'new',
-        excerpt: 'The tower was older than the village around it. And yet up there hung a bell that nobody had ever heard ring …',
-      },
     },
     process: {
       title: 'How we work together',

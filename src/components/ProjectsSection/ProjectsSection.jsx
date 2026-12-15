@@ -216,7 +216,7 @@ const ProjectsSection = (
                                             width: '100%',
                                             height: '100%'
                                         }}
-                                        src={`https://www.youtube.com/embed/${selectedMedia[currentMediaIndex].videoId}`}
+                                        src={`https://www.youtube-nocookie.com/embed/${selectedMedia[currentMediaIndex].videoId}`}
                                         title={selectedTitle}
                                         frameBorder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

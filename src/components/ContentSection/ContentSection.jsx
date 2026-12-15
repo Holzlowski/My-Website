@@ -1,7 +1,7 @@
 import { Container } from 'react-bootstrap';
 import { useTranslation } from 'react-i18next';
-import baumLogo from '../../assets/images/Bäumchen.png';
-import charakterBild from '../../assets/images/Ich.png';
+import baumLogo from '../../assets/images/Bäumchen.webp';
+import charakterBild from '../../assets/images/Ich.webp';
 import './ContentSection.css';
 
 

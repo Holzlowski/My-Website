@@ -2,21 +2,21 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { SOCIAL_LINKS } from '../constants';
 import proCopy from './proCopy';
+import { getMail, legalComplete } from '../legal/legalData';
 import CrewPosters from '../components/CrewPosters/CrewPosters';
 import avatar from '../assets/images/portrait-pro.jpg';
-import spell from '../assets/images/programming/SpellDashboard1.jpg';
-import pwm from '../assets/images/programming/PWM1.png';
+import spell from '../assets/images/programming/SpellDashboard1.webp';
+import pwm from '../assets/images/programming/PWM1.webp';
 import arkmon from '../assets/images/gameDevelopment/Arkmon Logo.jpg';
 import druck from '../assets/images/programming/Druckmanufaktur.jpg';
-import buch from '../assets/images/digitalArt/FussballBuch.jpg';
+import buch from '../assets/images/digitalArt/FussballBuch.webp';
 import fee from '../assets/images/penAndPaper/gute-fee.jpg';
 import opBanner from '../assets/images/penAndPaper/op-banner.jpg';
-import winter from '../assets/images/penAndPaper/winterkoenigin.jpg';
-import runen from '../assets/images/penAndPaper/runenherrscher.jpg';
-import randwache from '../assets/images/digitalArt/RandwachenTruppe.jpg';
+import winter from '../assets/images/penAndPaper/winterkoenigin.webp';
+import runen from '../assets/images/penAndPaper/runenherrscher.webp';
+import randwache from '../assets/images/digitalArt/RandwachenTruppe.webp';
 import './ProHome.css';
 
-const MAIL = 'holzlowski@gmail.com';
 const workImages = [spell, pwm, arkmon, druck, buch, fee];
 const looks = [opBanner, winter, runen, randwache];
 const stack = ['TypeScript', 'Angular', 'React', 'Node.js', 'Firebase', 'Unity · C#', 'PyTorch', 'Figma', 'Blender'];
@@ -170,7 +170,7 @@ export default function ProHome() {
             <h2>{c.contact.title}</h2>
             <p>{c.contact.text}</p>
             <div className="pro-actions">
-              <a className="pro-btn light" href={`mailto:${MAIL}`}>{c.contact.mail}</a>
+              <a className="pro-btn light" href={`mailto:${getMail()}`}>{c.contact.mail}</a>
               <a className="pro-btn ghost light" href={SOCIAL_LINKS.LINKEDIN} target="_blank" rel="noopener noreferrer">{c.contact.linkedin}</a>
             </div>
           </div>
@@ -180,7 +180,11 @@ export default function ProHome() {
       <footer className="pro-footer">
         <div className="pro-wrap">
           <span>© {new Date().getFullYear()} David Holz · {c.footer}</span>
-          <Link to="/persoenlich">{c.nav.personal} →</Link>
+          <nav className="pro-footer-links" aria-label="Rechtliches">
+            {legalComplete && <Link to="/impressum">Impressum</Link>}
+            {legalComplete && <Link to="/datenschutz">{lang === 'en' ? 'Privacy' : 'Datenschutz'}</Link>}
+            <Link to="/persoenlich">{c.nav.personal} →</Link>
+          </nav>
         </div>
       </footer>
     </div>

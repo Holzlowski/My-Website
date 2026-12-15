@@ -5,14 +5,14 @@ import ParallaxHeader from '../../components/ParallaxHeader/ParallaxHeader';
 import CharacterSection from '../../components/CharacterSection/CharacterSection';
 
 // Assets
-import backgroundImage from '../../assets/images/westria/Wüste.png';
-import foregroundImage from '../../assets/images/westria/Wüste_Vordergrund.png';
+import backgroundImage from '../../assets/images/westria/Wüste.webp';
+import foregroundImage from '../../assets/images/westria/Wüste_Vordergrund.webp';
 import OreliaMagie from '../../assets/images/skillkarten/Wüstensand.jpg';
-import OreliaPose from '../../assets/images/westria/Orelia.jpg';
-import OreliaVerletzt from '../../assets/images/westria/Orelia verletzt.png';
-import Djagami1 from '../../assets/images/westria/Djagami_links.png';
-import Djagami2 from '../../assets/images/westria/Djagami.png';
-import Djagami3 from '../../assets/images/westria/Djagami_rechts.png';
+import OreliaPose from '../../assets/images/westria/Orelia.webp';
+import OreliaVerletzt from '../../assets/images/westria/Orelia verletzt.webp';
+import Djagami1 from '../../assets/images/westria/Djagami_links.webp';
+import Djagami2 from '../../assets/images/westria/Djagami.webp';
+import Djagami3 from '../../assets/images/westria/Djagami_rechts.webp';
 
 import './WestriaPage.css';
 

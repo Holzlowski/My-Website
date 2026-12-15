@@ -1,33 +1,33 @@
-import HolzLinks from '../assets/images/digitalArt/DerHolz.jpg';
-import HolzMitte from '../assets/images/digitalArt/RagnaHolzbrock.jpg';
-import HolzRechts from '../assets/images/digitalArt/David.jpg';
+import HolzLinks from '../assets/images/digitalArt/DerHolz.webp';
+import HolzMitte from '../assets/images/digitalArt/RagnaHolzbrock.webp';
+import HolzRechts from '../assets/images/digitalArt/David.webp';
 import GodOfHolz from '../assets/images/digitalArt/GodOfHolz.jpg';
 import JellyGhosts from '../assets/images/digitalArt/JellyGhosts.jpg';
 import EisenHolz from '../assets/images/digitalArt/IronWood.jpg';
-import Jahreszahl from '../assets/images/digitalArt/2021.jpg';
-import BildBearbeitung from '../assets/images/digitalArt/Example.jpg';
-import BelkauUnbearbeitet from '../assets/images/digitalArt/Belkau_unbearbeitet.jpg';
-import BelkauBearbeitet from '../assets/images/digitalArt/Belkau_bearbeitet.jpg';
+import Jahreszahl from '../assets/images/digitalArt/2021.webp';
+import BildBearbeitung from '../assets/images/digitalArt/Example.webp';
+import BelkauUnbearbeitet from '../assets/images/digitalArt/Belkau_unbearbeitet.webp';
+import BelkauBearbeitet from '../assets/images/digitalArt/Belkau_bearbeitet.webp';
 import Apfel from '../assets/images/digitalArt/Apfel.jpg';
-import Orb from '../assets/images/digitalArt/Orb.jpg';
-import WoodGod from '../assets/images/digitalArt/WoodGod.jpg';
+import Orb from '../assets/images/digitalArt/Orb.webp';
+import WoodGod from '../assets/images/digitalArt/WoodGod.webp';
 import ParalaxEffekt from '../assets/images/digitalArt/ParalaxEffekt.jpg';
-import SpiritOfSkap from '../assets/images/digitalArt/SpiritOfSkap.png';
+import SpiritOfSkap from '../assets/images/digitalArt/SpiritOfSkap.webp';
 import PnPLogo from '../assets/images/digitalArt/PnPLogo.jpg';
-import RandwachenTruppe from '../assets/images/digitalArt/RandwachenTruppe.jpg';
+import RandwachenTruppe from '../assets/images/digitalArt/RandwachenTruppe.webp';
 import PlanetA from '../assets/images/digitalArt/PlanetA.jpg';
 import PlanetB from '../assets/images/digitalArt/PlanetB.jpg';
-import PlanetZ from '../assets/images/digitalArt/PlanetZ.jpg';
-import Tango from '../assets/images/digitalArt/Tango.jpg';
+import PlanetZ from '../assets/images/digitalArt/PlanetZ.webp';
+import Tango from '../assets/images/digitalArt/Tango.webp';
 import Tango2 from '../assets/images/digitalArt/Tango2.jpg';
 import Tango3 from '../assets/images/digitalArt/Tango3.jpg';
-import Tango4 from '../assets/images/digitalArt/Tango4.jpg';
-import GrinsekatzePlaymat from '../assets/images/digitalArt/GrinsekatzePlaymat.jpg';
+import Tango4 from '../assets/images/digitalArt/Tango4.webp';
+import GrinsekatzePlaymat from '../assets/images/digitalArt/GrinsekatzePlaymat.webp';
 import TacoTuesday from '../assets/images/digitalArt/TacoTuesday.jpg';
 
 
 
-import FussballBuch from '../assets/images/digitalArt/FussballBuch.jpg';
+import FussballBuch from '../assets/images/digitalArt/FussballBuch.webp';
 
 export const designProjects = [
     {

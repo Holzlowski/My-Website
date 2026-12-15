@@ -1,24 +1,24 @@
 // Alle 3D-Design Bilder importieren
-import Village from '../assets/images/threeD-design/Bilder/Village.jpg';
-import Topfpflanzen from '../assets/images/threeD-design/Bilder/Topfpflanzen.jpg';
+import Village from '../assets/images/threeD-design/Bilder/Village.webp';
+import Topfpflanzen from '../assets/images/threeD-design/Bilder/Topfpflanzen.webp';
 import Schokokuchen2 from '../assets/images/threeD-design/Bilder/Schokokuchen2.jpg';
 import Packung from '../assets/images/threeD-design/Bilder/Packung.jpg';
 import Orao from '../assets/images/threeD-design/Bilder/Orao.JPG';
 import Oger from '../assets/images/threeD-design/Bilder/Oger.jpg';
 import Mecka from '../assets/images/threeD-design/Bilder/Mecha.jpg';
 import LittleShag from '../assets/images/threeD-design/Bilder/little Shag.jpg';
-import Landscape from '../assets/images/threeD-design/Bilder/Landscape.jpg';
+import Landscape from '../assets/images/threeD-design/Bilder/Landscape.webp';
 import Kamehaus2 from '../assets/images/threeD-design/Bilder/Kamehaus2.jpg';
 import HeroTree from '../assets/images/threeD-design/Bilder/Hero Tree.jpg';
 import Haus from '../assets/images/threeD-design/Bilder/Haus.jpg';
-import FirstDoor from '../assets/images/threeD-design/Bilder/FirstDoor.jpg';
+import FirstDoor from '../assets/images/threeD-design/Bilder/FirstDoor.webp';
 import Donut from '../assets/images/threeD-design/Bilder/Donut.jpg';
 import Dice2 from '../assets/images/threeD-design/Bilder/Dice2.jpg';
 import Army from '../assets/images/threeD-design/Bilder/Army.jpg';
-import Alchemielabor from '../assets/images/threeD-design/Bilder/Alchemielabor.jpg';
+import Alchemielabor from '../assets/images/threeD-design/Bilder/Alchemielabor.webp';
 import Frog from '../assets/images/threeD-design/Bilder/Frog.jpg';
 import FlyingCar from '../assets/images/threeD-design/Bilder/Flying Car.jpg';
-import DH from '../assets/images/threeD-design/Bilder/DH.jpg';
+import DH from '../assets/images/threeD-design/Bilder/DH.webp';
 import Murmeln from '../assets/images/threeD-design/Bilder/Murmeln.jpg';
 
 import OraoSketch from '../assets/images/threeD-design/ZweitBilder/OraoRef.jpg';

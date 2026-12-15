@@ -134,3 +134,9 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Produktions-Build wird per gh-pages veröffentlicht, nicht eingecheckt
+/build
+
+# Lokale Vergleichs-Screenshots
+/vergleich
