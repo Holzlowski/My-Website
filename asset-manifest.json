@@ -1,16 +1,19 @@
 {
   "files": {
-    "main.css": "/My-Website/static/css/main.8a8cccf3.css",
-    "main.js": "/My-Website/static/js/main.1006141c.js",
+    "main.css": "/My-Website/static/css/main.8e987b2d.css",
+    "main.js": "/My-Website/static/js/main.4d72d077.js",
     "static/media/Belkau_unbearbeitet.webp": "/My-Website/static/media/Belkau_unbearbeitet.b6ee998c8659c617dc67.webp",
     "static/media/Belkau_bearbeitet.webp": "/My-Website/static/media/Belkau_bearbeitet.c17586c9619f52032151.webp",
     "static/media/winterkoenigin.webp": "/My-Website/static/media/winterkoenigin.d0c4fe95c027474c1f73.webp",
+    "static/media/FussballBuch-Doppelseite2.webp": "/My-Website/static/media/FussballBuch-Doppelseite2.d6afda47c5b4e72808c6.webp",
     "static/media/DH.webp": "/My-Website/static/media/DH.2b4988a785782cb6bd54.webp",
     "static/media/Äpfel3D.webp": "/My-Website/static/media/Äpfel3D.c4c2ba2b7d620582e29f.webp",
     "static/media/Example.webp": "/My-Website/static/media/Example.e221b5273de2ba28e18a.webp",
     "static/media/op-karte.webp": "/My-Website/static/media/op-karte.6bf4f392828b43ff6c8d.webp",
+    "static/media/FussballBuch-Doppelseite3.webp": "/My-Website/static/media/FussballBuch-Doppelseite3.14fe34c2299d1d56b421.webp",
     "static/media/Village.webp": "/My-Website/static/media/Village.f7830df03215643877e1.webp",
     "static/media/Alchemielabor.webp": "/My-Website/static/media/Alchemielabor.492d0110c932e8886e75.webp",
+    "static/media/FussballBuch-Doppelseite1.webp": "/My-Website/static/media/FussballBuch-Doppelseite1.5dea0799bf14fba04a6b.webp",
     "static/media/op-schiff.webp": "/My-Website/static/media/op-schiff.d79971bfeed346b428ef.webp",
     "static/media/FirstDoor.webp": "/My-Website/static/media/FirstDoor.9215b90e0ede2dc51c29.webp",
     "static/media/Landscape.webp": "/My-Website/static/media/Landscape.14c05860e114b64a6b67.webp",
@@ -108,11 +111,11 @@
     "static/media/PnPPlaner.jpg": "/My-Website/static/media/PnPPlaner.62f20110690873f47d1a.jpg",
     "static/media/JellyGhosts.jpg": "/My-Website/static/media/JellyGhosts.73241aa54e82a5343673.jpg",
     "index.html": "/My-Website/index.html",
-    "main.8a8cccf3.css.map": "/My-Website/static/css/main.8a8cccf3.css.map",
-    "main.1006141c.js.map": "/My-Website/static/js/main.1006141c.js.map"
+    "main.8e987b2d.css.map": "/My-Website/static/css/main.8e987b2d.css.map",
+    "main.4d72d077.js.map": "/My-Website/static/js/main.4d72d077.js.map"
   },
   "entrypoints": [
-    "static/css/main.8a8cccf3.css",
-    "static/js/main.1006141c.js"
+    "static/css/main.8e987b2d.css",
+    "static/js/main.4d72d077.js"
   ]
 }
