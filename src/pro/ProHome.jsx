@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { SOCIAL_LINKS } from '../constants';
 import proCopy from './proCopy';
 import ReaderDemo from './ReaderDemo';
-import avatar from '../assets/images/Avatar.png';
+import avatar from '../assets/images/portrait-pro.jpg';
 import spell from '../assets/images/programming/SpellDashboard1.jpg';
 import pwm from '../assets/images/programming/PWM1.png';
 import arkmon from '../assets/images/gameDevelopment/Arkmon Logo.jpg';

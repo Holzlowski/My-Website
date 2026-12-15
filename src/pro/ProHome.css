@@ -58,7 +58,7 @@
 .pro-btn.ghost.light { background: transparent; color: var(--paper) !important; border-color: rgba(255,255,255,.35); }
 
 .pro-portrait { position: relative; }
-.pro-portrait img { width: 100%; aspect-ratio: 1; object-fit: contain; object-position: center bottom; padding: 24px 24px 0; border-radius: 28px; background: linear-gradient(160deg, #dfe8df, #c9d8cb); }
+.pro-portrait img { width: 100%; aspect-ratio: 1; object-fit: cover; box-shadow: 0 30px 70px rgba(24, 53, 40, .28); border-radius: 28px; background: linear-gradient(160deg, #dfe8df, #c9d8cb); }
 .pro-facts { list-style: none; margin: 0; padding: 0; position: absolute; left: -32px; bottom: 28px; display: grid; gap: 8px; }
 .pro-facts li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 16px; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(20, 32, 26, .08); }
 .pro-facts strong { font-size: .95rem; }
