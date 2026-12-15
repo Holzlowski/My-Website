@@ -6,7 +6,7 @@ import CrewPosters from '../components/CrewPosters/CrewPosters';
 import avatar from '../assets/images/portrait-pro.jpg';
 import spell from '../assets/images/programming/SpellDashboard1.jpg';
 import pwm from '../assets/images/programming/PWM1.png';
-import arkmon from '../assets/images/gameDevelopment/arkmon/kampf.jpg';
+import arkmon from '../assets/images/gameDevelopment/Arkmon Logo.jpg';
 import druck from '../assets/images/programming/Druckmanufaktur.jpg';
 import buch from '../assets/images/digitalArt/FussballBuch.jpg';
 import fee from '../assets/images/penAndPaper/gute-fee.jpg';
