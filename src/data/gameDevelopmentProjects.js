@@ -1,4 +1,3 @@
-import Arkmon_kampf from '../assets/images/gameDevelopment/arkmon/kampf.jpg';
 import Arkmon_partnerwahl from '../assets/images/gameDevelopment/arkmon/partnerwahl.jpg';
 import Arkmon_burg from '../assets/images/gameDevelopment/arkmon/burg.jpg';
 import Arkmon_beschwoerung from '../assets/images/gameDevelopment/arkmon/beschwoerung.jpg';
@@ -20,20 +19,12 @@ export const gameDevelopmentProjects = [
         title: "Arkmon",
         description: "Die Idee zu diesem Spiel kam mir in einem Traum. Es ist stark von Pokémon inspiriert, aber mit dynamischeren Kämpfen auf einem Gridfeld, bei denen Attacken das Spielfeld selbst beeinflussen können. Das Spiel befindet sich noch in der Entwicklungsphase, allerdings steht das Grundgerüst bereits: Dialogsystem mit Verzweigungen, ein funktionierendes Gridsystem und erste einfache Kämpfe sind schon spielbar.",
         media: [
-            { type: "image", src: Arkmon_kampf },
+            { type: "image", src: Arkmon },
             { type: "image", src: Arkmon_partnerwahl },
             { type: "image", src: Arkmon_burg },
             { type: "image", src: Arkmon_beschwoerung },
             { type: "image", src: Arkmon_arkanmeisterin },
-            { type: "image", src: Arkmon_hauptmenue },
-            {
-                type: "image",
-                src: Arkmon
-            },
-            {
-                type: "youtube",
-                videoId: "Hw4iTRCwYJw"
-            }
+            { type: "image", src: Arkmon_hauptmenue }
         ],
 
         link: "https://github.com/Holzlowski/Arkmon"
