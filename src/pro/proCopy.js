@@ -33,7 +33,7 @@ const proCopy = {
         { tag: 'Eigenes Spiel · Unity', title: 'Arkmon', text: 'Monster-RPG mit taktischen Kämpfen auf einem Raster, verzweigten Dialogen und Attacken, die das Spielfeld verändern. In Entwicklung.', to: '/Game-Development' },
         { tag: 'Webseite · Familienbetrieb', title: 'Druckmanufaktur Stendal', text: 'Neuer Webauftritt für die Druckerei meines Vaters: Produkte, Veredelungen und ein klarer Weg zur Anfrage. Ruhig, warm und mobil gut lesbar.', to: '/Programming' },
         { tag: 'Buchgestaltung · Auftrag', title: 'Mit Volldampf durch die Ligen', text: 'Satz und Gestaltung einer Fußball-Chronik mit rund 260 Seiten: Zeitungsausschnitte, Fotos, Statistiken und Karten, druckfertig aufbereitet.', to: '/DigitalArt' },
-        { tag: 'Schreiben · Roman in Arbeit', title: 'Detektiv Gute Fee', text: 'Ein Märchen-Noir: Die gute Fee ermittelt dort, wo die Geschichten nicht gut ausgehen. Mein eigenes Schreibprojekt.', to: '/Pen-and-Paper' },
+        { tag: 'Schreiben · Roman in Arbeit', title: 'Detektiv Gute Fee', text: 'Ein Märchen-Noir: Die gute Fee ermittelt dort, wo die Geschichten nicht gut ausgehen. Mein eigenes Schreibprojekt. Cover: KI-generiert.', to: '/Pen-and-Paper' },
       ],
     },
     nda: {
@@ -125,7 +125,7 @@ const proCopy = {
         { tag: 'Own game · Unity', title: 'Arkmon', text: 'Monster RPG with tactical grid battles, branching dialogue and attacks that reshape the battlefield. In development.', to: '/Game-Development' },
         { tag: 'Website · Family business', title: 'Druckmanufaktur Stendal', text: 'New website for my father’s print shop: products, finishes and a clear path to a quote. Calm, warm and easy to read on mobile.', to: '/Programming' },
         { tag: 'Book design · Client work', title: 'Full Steam Through the Leagues', text: 'Typesetting and design of a 260-page football chronicle: newspaper clippings, photos, statistics and maps, made print-ready.', to: '/DigitalArt' },
-        { tag: 'Writing · Novel in progress', title: 'Detective Good Fairy', text: 'A fairy-tale noir: the good fairy investigates where stories don’t end happily. My own writing project.', to: '/Pen-and-Paper' },
+        { tag: 'Writing · Novel in progress', title: 'Detective Good Fairy', text: 'A fairy-tale noir: the good fairy investigates where stories don’t end happily. My own writing project. Cover: AI-generated.', to: '/Pen-and-Paper' },
       ],
     },
     nda: {
