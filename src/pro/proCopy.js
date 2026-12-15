@@ -1,0 +1,165 @@
+// Texte der professionellen Variante (DE/EN). Nur belegbare Angaben, keine erfundenen Kunden oder Kennzahlen.
+const proCopy = {
+  de: {
+    nav: { services: 'Leistungen', work: 'Arbeiten', reader: 'Leseseiten', contact: 'Kontakt', personal: 'Persönliche Seite' },
+    hero: {
+      kicker: 'Freiberuflicher Entwickler · Stendal & Berlin',
+      title: ['Software, die man', 'gerne benutzt.'],
+      lead: 'Ich entwickle Webanwendungen, interaktive Prototypen und Spiele, mit dem Blick eines gelernten Mediengestalters für Oberflächen, die sich selbst erklären.',
+      primary: 'Projekt besprechen',
+      secondary: 'Arbeiten ansehen',
+      facts: [
+        ['M.Sc.', 'Medieninformatik'],
+        ['Fraunhofer', 'Projekterfahrung'],
+        ['Mediengestalter', 'Ausbildung'],
+      ],
+    },
+    stackTitle: 'Werkzeuge, mit denen ich arbeite',
+    services: {
+      title: 'Wobei ich helfe',
+      items: [
+        { n: '01', title: 'Webanwendungen', text: 'Frontends mit Angular oder React und TypeScript, angebunden an Backend und Datenbank. Neue Features in bestehenden Projekten oder ein sauberer Start.' },
+        { n: '02', title: 'Prototypen & Dashboards', text: 'Ideen schnell klickbar machen, in Figma oder direkt im Code. Daten so aufbereiten, dass man auf einen Blick versteht, was los ist.' },
+        { n: '03', title: 'Games & Interaktives', text: 'Gameplay-Prototypen und interaktive Erlebnisse in Unity und C#, von der Mechanik bis zum Dialogsystem.' },
+        { n: '04', title: 'KI-Integration', text: 'Machine-Learning-Modelle mit PyTorch und KI-gestützte Features dort einsetzen, wo sie wirklich Arbeit abnehmen.' },
+      ],
+    },
+    work: {
+      title: 'Ausgewählte Arbeiten',
+      all: 'Alle Projekte',
+      items: [
+        { tag: 'Teamprojekt · Fraunhofer FOKUS', title: 'SPELL Dashboard', text: 'Widget-basiertes Dashboard zur Visualisierung von Sensordaten und zur Koordination freiwilliger Ersthelfer. Ich habe an der Oberfläche mitgearbeitet; die Bilder zeigen frühe Mockups.', to: '/Programming' },
+        { tag: 'Eigenes Projekt · Angular', title: 'Password Manager', text: 'Verschlüsselte Passwortverwaltung mit Angular-Frontend und Firebase.', to: '/Programming' },
+        { tag: 'Eigenes Spiel · Unity', title: 'Arkmon', text: 'Monster-RPG mit taktischen Kämpfen auf einem Raster, verzweigten Dialogen und Attacken, die das Spielfeld verändern. In Entwicklung.', to: '/Game-Development' },
+        { tag: 'UX-Prototyp · Figma', title: 'PnP Planner', text: 'Klickbarer Prototyp zur Planung von Pen-&-Paper-Runden, von der Idee bis zum fertigen Flow.', to: '/Programming' },
+      ],
+    },
+    reader: {
+      kicker: 'Case Study',
+      title: 'Interaktive Leseseiten für Pen-&-Paper-Kampagnen',
+      lead: 'Als Spielleiter wollte ich, dass meine Gruppe zwischen den Sitzungen in der Geschichte bleibt. Statt verstreuter Notizen bekommt jede Kampagne eine eigene Leseseite: ein lebendes Buch, das mit jeder Sitzung wächst.',
+      problemTitle: 'Das Problem',
+      problem: 'Handlung, Figuren und Beziehungen verteilen sich über Chats, PDFs und Zettel. Wer eine Sitzung verpasst, verliert den Faden.',
+      solutionTitle: 'Die Lösung',
+      solution: 'Eine Webseite pro Kampagne, die ich mit einem eigenen Workflow nach jeder Sitzung fortschreibe und an alle Mitspielenden teile.',
+      features: [
+        ['Ungelesen-Markierung', 'Neue Szenen sind markiert, bis man sie gelesen hat.'],
+        ['Charakterbögen', 'Werte und Hintergrund jeder Spielfigur auf einen Blick.'],
+        ['Register', 'Orte, Figuren und Begriffe mit Querverweisen.'],
+        ['Beziehungsnetz', 'Wer kennt wen, wer schuldet wem etwas, visuell dargestellt.'],
+      ],
+      note: 'Die Vorschau zeigt eine erfundene Beispielkampagne. Die echten Seiten gehören den laufenden Runden und bleiben bei den Spielenden.',
+      demo: {
+        title: 'Die Glocke von Nebelfurt',
+        chapter: 'Kapitel 3',
+        tabs: ['Geschichte', 'Figuren', 'Register', 'Netz'],
+        scenes: [
+          { t: 'Ankunft im Nebel', unread: false },
+          { t: 'Das schweigende Dorf', unread: false },
+          { t: 'Eine Glocke ohne Klöppel', unread: true },
+          { t: 'Wer läutet um Mitternacht?', unread: true },
+        ],
+        newLabel: 'neu',
+        excerpt: 'Der Turm war älter als das Dorf, das ihn umgab. Und doch hing dort oben eine Glocke, die niemand je hatte läuten hören …',
+      },
+    },
+    process: {
+      title: 'So arbeiten wir zusammen',
+      steps: [
+        ['Kennenlernen', 'Wir klären Ziel, Ausgangslage und was „fertig“ bedeutet.'],
+        ['Planen', 'Ein überschaubarer erster Schritt mit klarem Umfang und Zeitbudget.'],
+        ['Umsetzen', 'Regelmäßige Zwischenstände, damit du früh siehst, wohin es geht.'],
+        ['Übergeben', 'Sauberer Code, kurze Dokumentation und eine ordentliche Übergabe.'],
+      ],
+    },
+    contact: {
+      title: 'Lass uns über dein Projekt sprechen.',
+      text: 'Schreib mir kurz, worum es geht. Ich melde mich mit ein paar Fragen und einem Vorschlag für den nächsten Schritt.',
+      mail: 'E-Mail schreiben',
+      linkedin: 'LinkedIn',
+    },
+    footer: 'Gebaut mit React.',
+  },
+  en: {
+    nav: { services: 'Services', work: 'Work', reader: 'Reader pages', contact: 'Contact', personal: 'Personal site' },
+    hero: {
+      kicker: 'Freelance developer · Stendal & Berlin',
+      title: ['Software people', 'enjoy using.'],
+      lead: 'I build web applications, interactive prototypes and games, with a trained media designer’s eye for interfaces that explain themselves.',
+      primary: 'Discuss a project',
+      secondary: 'See my work',
+      facts: [
+        ['M.Sc.', 'Media Computing'],
+        ['Fraunhofer', 'Project experience'],
+        ['Media designer', 'Vocational training'],
+      ],
+    },
+    stackTitle: 'Tools I work with',
+    services: {
+      title: 'How I can help',
+      items: [
+        { n: '01', title: 'Web applications', text: 'Angular or React frontends in TypeScript, connected to backend and database. New features for existing products or a clean start.' },
+        { n: '02', title: 'Prototypes & dashboards', text: 'Making ideas clickable fast, in Figma or straight in code. Presenting data so you see what’s going on at a glance.' },
+        { n: '03', title: 'Games & interactive', text: 'Gameplay prototypes and interactive experiences in Unity and C#, from mechanics to dialogue systems.' },
+        { n: '04', title: 'AI integration', text: 'Machine learning models with PyTorch and AI-powered features where they actually save work.' },
+      ],
+    },
+    work: {
+      title: 'Selected work',
+      all: 'All projects',
+      items: [
+        { tag: 'Team project · Fraunhofer FOKUS', title: 'SPELL Dashboard', text: 'Widget-based dashboard for visualising sensor data and coordinating volunteer first responders. I contributed to the interface; images show early mockups.', to: '/Programming' },
+        { tag: 'Own project · Angular', title: 'Password Manager', text: 'Encrypted password management with an Angular frontend and Firebase.', to: '/Programming' },
+        { tag: 'Own game · Unity', title: 'Arkmon', text: 'Monster RPG with tactical grid battles, branching dialogue and attacks that reshape the battlefield. In development.', to: '/Game-Development' },
+        { tag: 'UX prototype · Figma', title: 'PnP Planner', text: 'Clickable prototype for planning tabletop sessions, from idea to finished flow.', to: '/Programming' },
+      ],
+    },
+    reader: {
+      kicker: 'Case study',
+      title: 'Interactive reader pages for tabletop campaigns',
+      lead: 'As a game master I wanted my group to stay in the story between sessions. Instead of scattered notes, every campaign gets its own reader page: a living book that grows with each session.',
+      problemTitle: 'The problem',
+      problem: 'Plot, characters and relationships end up spread across chats, PDFs and scraps of paper. Miss a session and you lose the thread.',
+      solutionTitle: 'The solution',
+      solution: 'One web page per campaign, which I extend after every session with my own workflow and share with all players.',
+      features: [
+        ['Unread markers', 'New scenes stay highlighted until you’ve read them.'],
+        ['Character sheets', 'Stats and backstory of every player character at a glance.'],
+        ['Index', 'Places, people and terms with cross-references.'],
+        ['Relationship web', 'Who knows whom and who owes whom, shown visually.'],
+      ],
+      note: 'The preview shows a made-up sample campaign. The real pages belong to the running groups and stay with the players.',
+      demo: {
+        title: 'The Bell of Mistford',
+        chapter: 'Chapter 3',
+        tabs: ['Story', 'Characters', 'Index', 'Web'],
+        scenes: [
+          { t: 'Arrival in the mist', unread: false },
+          { t: 'The silent village', unread: false },
+          { t: 'A bell without a clapper', unread: true },
+          { t: 'Who rings at midnight?', unread: true },
+        ],
+        newLabel: 'new',
+        excerpt: 'The tower was older than the village around it. And yet up there hung a bell that nobody had ever heard ring …',
+      },
+    },
+    process: {
+      title: 'How we work together',
+      steps: [
+        ['Get to know', 'We clarify the goal, the starting point and what “done” means.'],
+        ['Plan', 'A manageable first step with a clear scope and time budget.'],
+        ['Build', 'Regular check-ins so you see early where things are heading.'],
+        ['Hand over', 'Clean code, short documentation and a proper handover.'],
+      ],
+    },
+    contact: {
+      title: 'Let’s talk about your project.',
+      text: 'Drop me a short note about what you need. I’ll get back with a few questions and a suggestion for the next step.',
+      mail: 'Send an email',
+      linkedin: 'LinkedIn',
+    },
+    footer: 'Built with React.',
+  },
+};
+
+export default proCopy;

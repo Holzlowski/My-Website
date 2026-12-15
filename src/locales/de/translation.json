@@ -5,7 +5,8 @@
     "gamedev": "Game Development",
     "digitalart": "Digital Art",
     "3ddesign": "3D Design",
-    "westria": "Westria"
+    "westria": "Westria",
+    "proView": "Profi-Ansicht ↗"
   },
   "hero": {
     "loading": "Bilder laden...",
@@ -81,7 +82,7 @@
         "description": "In diesem Projekt habe ich einen Double-Exposure-Effekt umgesetzt, bei dem zwei Bilder kreativ miteinander kombiniert werden. Dabei habe ich natürlich einen Wald als Hintergrund verwendet."
       },
       "ragna-holzbrock": {
-        "title": "Ragna Holzbrock", 
+        "title": "Ragna Holzbrock",
         "description": "Inspiriert von der Serie Vikings, die ich sehr gerne geschaut habe, wollte ich selbst Teil dieser Welt sein. Aus dieser Idee entstand dieses Bild, das mich selbst im Stil der Wikinger darstellt."
       },
       "ich": {
@@ -105,7 +106,7 @@
         "description": "Meine Faszination für Planeten und das Universum hat mich dazu inspiriert, meine eigenen kleinen Welten zu erschaffen. Auch wenn es vielleicht anders wirkt, ist dieser Planet komplett in 2D gestaltet und in After Effects animiert worden."
       },
       "planet-b": {
-        "title": "Planet B", 
+        "title": "Planet B",
         "description": "Ein weiteres 2D-Animationsprojekt, das ich in After Effects umgesetzt habe. Dabei habe ich mit verschiedenen Animationstechniken experimentiert, um dem Planeten Leben einzuhauchen."
       },
       "planet-z": {
@@ -261,7 +262,7 @@
         "description": "In diesem Spiel schlüpfen die Spieler in die Rolle einer Zwergin, die in einer Mine nach wertvollen Ressourcen gräbt. Dwarf Digger kombiniert Puzzle- und Strategie-Elemente: Nur wer seine Werkzeuge und Fähigkeiten clever einsetzt, erreicht die tiefsten Ebenen der Mine."
       },
       "escape-the-pandemic": {
-        "title": "Escape The Pandemic", 
+        "title": "Escape The Pandemic",
         "description": "Dieses mobile Spiel entstand während der Corona-Pandemie. Die Spieler erkunden das Level, indem sie ihr Handy bewegen, und müssen in einem Labor verschiedene Rätsel lösen, um das Gegenmittel gegen das Virus zu finden."
       },
       "gravity-galaxy": {

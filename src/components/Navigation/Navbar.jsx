@@ -25,7 +25,7 @@ function NavigationBar() {
             onToggle={setExpanded}
         >
             <Container>
-                <Navbar.Brand as={Link} to="/" onClick={handleNavClick}>
+                <Navbar.Brand as={Link} to="/persoenlich" onClick={handleNavClick}>
                     <img 
                         src={logoName} 
                         alt="Baum Logo" 
@@ -35,13 +35,14 @@ function NavigationBar() {
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav"> 
                     <Nav className="me-auto">
-                        <Nav.Link as={Link} to="/" onClick={handleNavClick}>{t('navigation.home')}</Nav.Link>
+                        <Nav.Link as={Link} to="/persoenlich" onClick={handleNavClick}>{t('navigation.home')}</Nav.Link>
                         <Nav.Link as={Link} to="/Programming" onClick={handleNavClick}>{t('navigation.programming')}</Nav.Link>
                         <Nav.Link as={Link} to="/Game-Development" onClick={handleNavClick}>{t('navigation.gamedev')}</Nav.Link>
                         <Nav.Link as={Link} to="/DigitalArt" onClick={handleNavClick}>{t('navigation.digitalart')}</Nav.Link>
                         <Nav.Link as={Link} to="/3D-Design" onClick={handleNavClick}>{t('navigation.3ddesign')}</Nav.Link>
                         <Nav.Link as={Link} to="/Westria" onClick={handleNavClick}>{t('navigation.westria')}</Nav.Link>
                     </Nav>
+                    <Nav.Link as={Link} to="/" onClick={handleNavClick} className="pro-view-link">{t('navigation.proView')}</Nav.Link>
                     <LanguageSwitcher />
                 </Navbar.Collapse>
             </Container>

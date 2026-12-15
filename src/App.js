@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Outlet, useLocation } from 'react-router-dom';
 import {
   NavigationBar,
   SocialSidebar,
@@ -9,6 +9,7 @@ import {
 } from './components';
 import WestriaPage from './pages/Westria/WestriaPage';
 import PortfolioPage from './pages/PortfolioPage';
+import ProHome from './pro/ProHome';
 import './App.css';
 
 function ScrollToTop() {
@@ -21,22 +22,32 @@ function ScrollToTop() {
   return null;
 }
 
-function App() {
+// Rahmen der persönlichen Variante: Navigation, Social-Leiste, Unterseiten
+function PersonalLayout() {
   return (
     <>
-      <Router basename="/My-Website">
-        <ScrollToTop />
-
-        {/* Navigation */}
-        <NavigationBar className="fixed-navbar" />
-        
-        {/* Social Media Bar - Desktop sidebar, Mobile footer */}
+      <NavigationBar className="fixed-navbar" />
+      <SocialSidebar />
+      <Outlet />
+      <div className="mobile-footer">
         <SocialSidebar />
-        
-        <Routes>
-          <Route path="/" element={
+      </div>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <Router basename="/My-Website">
+      <ScrollToTop />
+      <Routes>
+        {/* Professionelle Variante */}
+        <Route path="/" element={<ProHome />} />
+
+        {/* Persönliche Variante */}
+        <Route element={<PersonalLayout />}>
+          <Route path="/persoenlich" element={
             <>
-              {/* Background Image */}
               <BackgroundImage />
               <HeroSection />
               <ContentSection />
@@ -55,14 +66,9 @@ function App() {
             <PortfolioPage category="threeDProjects" translationKey="3d" />
           } />
           <Route path="/westria" element={<WestriaPage />} />
-        </Routes>
-        
-        {/* Footer for Mobile - after all content */}
-        <div className="mobile-footer">
-          <SocialSidebar />
-        </div>
-      </Router>
-    </>
+        </Route>
+      </Routes>
+    </Router>
   );
 }
 

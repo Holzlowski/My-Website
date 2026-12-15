@@ -5,7 +5,8 @@
     "gamedev": "Game Development",
     "digitalart": "Digital Art",
     "3ddesign": "3D Design",
-    "westria": "Westria"
+    "westria": "Westria",
+    "proView": "Professional view ↗"
   },
   "hero": {
     "loading": "Loading images...",
@@ -109,7 +110,7 @@
         "description": "Another 2D animation project that I implemented in After Effects. I experimented with different animation techniques to bring the planet to life."
       },
       "planet-z": {
-        "title": "Planet Z", 
+        "title": "Planet Z",
         "description": "The third planet in my little animation series. Each planet has its own personality and story."
       },
       "tango-flyer": {
@@ -265,7 +266,7 @@
         "description": "This mobile game was created during the Corona pandemic. Players explore the level by moving their phone and must solve various puzzles in a laboratory to find the antidote to the virus."
       },
       "gravity-galaxy": {
-        "title": "Gravity Galaxy", 
+        "title": "Gravity Galaxy",
         "description": "This playable prototype was created as part of my master's thesis and explores the possibilities of gravity in an intergalactic setting. Inspired by Mario Galaxy, the goal was to explore different planetary shapes."
       },
       "hungry-games": {
