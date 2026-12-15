@@ -304,7 +304,9 @@
       },
       "spell-dashboard": {
         "title": "SPELL Dashboard",
-        "description": "A dashboard I worked on at the Fraunhofer Institute: widgets visualise sensor data in real time and help coordinate volunteer first responders in emergencies. Images show early mockups."
+        "description": "A dashboard I worked on at the Fraunhofer Institute: widgets visualise sensor data in real time and help coordinate volunteer first responders in emergencies. Images show early mockups.",
+        "kicker": "Team project · Fraunhofer FOKUS",
+        "more": "View mockups →"
       },
       "meine-webseite": {
         "title": "My Website",
@@ -328,7 +330,8 @@
       },
       "druckmanufaktur-stendal": {
         "title": "Druckmanufaktur Stendal",
-        "description": "A website concept for my father’s print shop: a clear structure for services, thesis binding and opening hours, bold typography and a direct line by phone or email."
+        "description": "A website concept for my father’s print shop: a clear structure for services, thesis binding and opening hours, bold typography and a direct line by phone or email.",
+        "kicker": "Website · Family business"
       }
     },
     "pnp": {

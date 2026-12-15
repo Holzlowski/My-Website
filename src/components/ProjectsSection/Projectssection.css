@@ -306,9 +306,10 @@
     width: 38%;
     height: auto;
     min-height: 340px;
-    background: #1b3427;
+    background: #ece8e0;
 }
-.project-card-featured .project-card-media img { object-fit: contain; }
+.project-card-featured .project-card-media img { object-fit: cover; }
+.project-card-featured .project-card-media.is-contain img { object-fit: contain; }
 .project-card-featured .card-body { padding: 2rem 2.25rem; justify-content: center; }
 .project-kicker {
     font-size: .78rem;
@@ -319,6 +320,7 @@
     margin-bottom: .5rem;
 }
 .project-card-featured .card-title { font-size: 1.6rem; }
+.project-card-featured .card-link { margin-top: .75rem; }
 .project-featured-thumbs { display: flex; gap: 12px; margin: 1rem 0 1.25rem; flex-wrap: wrap; }
 .project-featured-thumbs button {
     border: 0; padding: 0; background: none; border-radius: 8px; overflow: hidden;

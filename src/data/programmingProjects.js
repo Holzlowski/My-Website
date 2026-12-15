@@ -17,16 +17,12 @@ export const programmingProjects = [
     {
         title: "Druckmanufaktur Stendal",
         description: "Webseiten-Entwurf für die Druckerei meines Vaters.",
+        featured: true,
         image: Druckmanufaktur
     },
     {
-        title: "PnP Planner",
-        description: "Ein interaktiver Figma-Prototyp zur Planung und Verwaltung von Pen-&-Paper-Runden. Ich war von der Ideenfindung über die Konzeption bis hin zur finalen Umsetzung des Prototyps maßgeblich beteiligt.",
-        image: PnPPlaner,
-        link: "https://www.figma.com/proto/ApqVE9q6eDFiFAf1T3nSAH/Pen---Paper-Planner?node-id=283-5240&starting-point-node-id=306%3A4740&t=Y27zVeTFBrKZorAo-1"
-    },
-    {
         title: "Spell Dashboard",
+        featured: true,
         description: "Ein Dashboard-Projekt, an dem ich während meiner Zeit beim Fraunhofer Institut mitgearbeitet habe. Mit diesem Tool können individuelle Widgets erstellt werden, um Sensordaten in Echtzeit zu visualisieren. Zudem ermöglicht es die Koordination und Mobilisierung freiwilliger Ersthelfer in Gefahrensituationen. Da ich keine Bilder des finalen Projekts habe, sind hier nur ältere Mockups zu sehen.",
         media: [
             {
@@ -39,6 +35,12 @@ export const programmingProjects = [
             }
         ],
         link: "https://www.fokus.fraunhofer.de/de/espri/projekte/spell.html"
+    },
+    {
+        title: "PnP Planner",
+        description: "Ein interaktiver Figma-Prototyp zur Planung und Verwaltung von Pen-&-Paper-Runden. Ich war von der Ideenfindung über die Konzeption bis hin zur finalen Umsetzung des Prototyps maßgeblich beteiligt.",
+        image: PnPPlaner,
+        link: "https://www.figma.com/proto/ApqVE9q6eDFiFAf1T3nSAH/Pen---Paper-Planner?node-id=283-5240&starting-point-node-id=306%3A4740&t=Y27zVeTFBrKZorAo-1"
     },
     {
         title: "Meine Webseite",

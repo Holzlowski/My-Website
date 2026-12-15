@@ -304,7 +304,9 @@
       },
       "spell-dashboard": {
         "title": "SPELL Dashboard",
-        "description": "Ein Dashboard, an dem ich am Fraunhofer-Institut mitgearbeitet habe: Widgets visualisieren Sensordaten in Echtzeit und helfen, freiwillige Ersthelfer in Gefahrenlagen zu koordinieren. Die Bilder zeigen frühe Mockups."
+        "description": "Ein Dashboard, an dem ich am Fraunhofer-Institut mitgearbeitet habe: Widgets visualisieren Sensordaten in Echtzeit und helfen, freiwillige Ersthelfer in Gefahrenlagen zu koordinieren. Die Bilder zeigen frühe Mockups.",
+        "kicker": "Teamprojekt · Fraunhofer FOKUS",
+        "more": "Mockups ansehen →"
       },
       "meine-webseite": {
         "title": "Meine Webseite",
@@ -328,7 +330,8 @@
       },
       "druckmanufaktur-stendal": {
         "title": "Druckmanufaktur Stendal",
-        "description": "Ein Webseiten-Entwurf für die Druckerei meines Vaters: klare Struktur für Leistungen, Abschlussarbeiten und Öffnungszeiten, kräftige Typografie und ein direkter Draht per Telefon oder E-Mail."
+        "description": "Ein Webseiten-Entwurf für die Druckerei meines Vaters: klare Struktur für Leistungen, Abschlussarbeiten und Öffnungszeiten, kräftige Typografie und ein direkter Draht per Telefon oder E-Mail.",
+        "kicker": "Webseite · Familienbetrieb"
       }
     },
     "pnp": {

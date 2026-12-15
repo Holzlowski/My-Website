@@ -144,7 +144,10 @@ const ProjectsSection = (
                             className={`project-col scroll-fade-up-stagger ${projectsVisible ? 'visible' : ''}`}
                         >
                             <Card className="project-card project-card-featured mb-2 hover-effect">
-                                <div className="project-card-media">
+                                <div
+                                    className={`project-card-media${project.mediaBg ? ' is-contain' : ''}`}
+                                    style={project.mediaBg ? { background: project.mediaBg } : undefined}
+                                >
                                     {firstImage && (
                                         <img
                                             src={firstImage}
@@ -175,6 +178,11 @@ const ProjectsSection = (
                                         <button type="button" className="project-featured-more" onClick={() => handleImageClick(project, 1)}>
                                             {project.moreLabel}
                                         </button>
+                                    )}
+                                    {project.link && (
+                                        <Card.Link href={project.link} target="_blank" rel="noopener noreferrer">
+                                            {project.linkText || "Link zum Projekt"}
+                                        </Card.Link>
                                     )}
                                 </Card.Body>
                             </Card>

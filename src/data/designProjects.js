@@ -37,6 +37,7 @@ export const designProjects = [
         title: "Mit Volldampf durch die Ligen",
         description: "Buchsatz für ein Fußball-Chronikbuch.",
         featured: true,
+        mediaBg: '#1b3427',
         image: FussballBuch,
         media: [
             { type: 'image', src: FussballBuch },
