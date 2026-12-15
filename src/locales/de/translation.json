@@ -6,7 +6,8 @@
     "digitalart": "Digital Art",
     "3ddesign": "3D Design",
     "westria": "Westria",
-    "proView": "Profi-Ansicht ↗"
+    "proView": "Profi-Ansicht ↗",
+    "pnp": "Pen & Paper"
   },
   "hero": {
     "loading": "Bilder laden...",
@@ -30,7 +31,11 @@
       "title": "3D-Design-Projekte",
       "description": "Schon als Kind haben mich 3D-Modelle und Animationen fasziniert. Im Studium habe ich mich dann intensiv mit 3D-Design und -Modellierung beschäftigt und mein Wissen stetig erweitert. Dabei hat es mir Blender besonders angetan."
     },
-    "loading": "Bilder laden..."
+    "loading": "Bilder laden...",
+    "pnp": {
+      "title": "Pen & Paper & Geschichten",
+      "description": "Seit Jahren leite ich Pen-&-Paper-Runden. Für jede Kampagne baue ich eine eigene Leseseite, damit die Gruppe auch zwischen den Sitzungen in der Geschichte bleibt. Daneben schreibe ich an meinem ersten Roman. Die Seiten selbst bleiben bei den Spielenden, hier gibt es einen Blick auf Gestaltung und Ideen."
+    }
   },
   "content": {
     "welcome": "Willkommen in meinem Wald",
@@ -79,241 +84,267 @@
     "design": {
       "double-exposure": {
         "title": "Double Exposure",
-        "description": "In diesem Projekt habe ich einen Double-Exposure-Effekt umgesetzt, bei dem zwei Bilder kreativ miteinander kombiniert werden. Dabei habe ich natürlich einen Wald als Hintergrund verwendet."
+        "description": "Zwei Fotos, ein Motiv: Bei diesem Double-Exposure-Effekt verschmilzt ein Porträt mit einem Wald. Bei meinem Namen war das Motiv ja quasi vorgegeben. Umgesetzt in Photoshop."
       },
       "ragna-holzbrock": {
         "title": "Ragna Holzbrock",
-        "description": "Inspiriert von der Serie Vikings, die ich sehr gerne geschaut habe, wollte ich selbst Teil dieser Welt sein. Aus dieser Idee entstand dieses Bild, das mich selbst im Stil der Wikinger darstellt."
+        "description": "Nach ein paar Staffeln „Vikings“ wollte ich selbst Teil dieser Welt sein. Also habe ich mich in Photoshop kurzerhand zum Wikinger gemacht."
       },
       "ich": {
         "title": "Ich",
-        "description": "Dieses Bild entstand während meines Praktikums in Amsterdam. Anschließend habe ich es leicht in Photoshop bearbeitet, um Farben und Stimmung hervorzuheben."
+        "description": "Ein Foto aus meinem Praktikum in Amsterdam, in Photoshop nachbearbeitet, um Farben und Stimmung herauszuarbeiten."
       },
       "god-of-holz": {
         "title": "God of Holz",
-        "description": "Ein guter Freund und ich sind große Fans der God of War-Reihe. Also dachten wir uns: Warum nicht unsere eigene Geschichte erzählen?"
+        "description": "Ein Freund und ich sind große Fans von „God of War“. Also haben wir unsere eigene Version erzählt, mit uns in den Hauptrollen. Composing in Photoshop."
       },
       "jelly-ghosts": {
         "title": "Jelly Ghosts",
-        "description": "Diese leuchtenden Geisterquallen wurden in Photoshop illustriert und sind inspiriert von einer Szene aus Avatar: Die Legende von Korra."
+        "description": "Leuchtende Geisterquallen, in Photoshop illustriert. Inspiriert von einer Szene aus „Die Legende von Korra“."
       },
       "eisen-holz": {
         "title": "Eisen Holz",
-        "description": "Ich vermisse die Zeit, in der Halil und ich gemeinsam an unseren Manga gearbeitet haben. Halil, falls du das liest, kommt bitte zurück 😂"
+        "description": "Ein Bild aus der Zeit, in der Halil und ich zusammen an unserem Manga gearbeitet haben. Ich vermisse diese Zeit. Halil, falls du das liest: Komm zurück 😂"
       },
       "planet-a": {
         "title": "Planet A",
-        "description": "Meine Faszination für Planeten und das Universum hat mich dazu inspiriert, meine eigenen kleinen Welten zu erschaffen. Auch wenn es vielleicht anders wirkt, ist dieser Planet komplett in 2D gestaltet und in After Effects animiert worden."
+        "description": "Der erste Planet meiner kleinen Animationsreihe. Er wirkt räumlich, ist aber komplett in 2D gestaltet und in After Effects animiert."
       },
       "planet-b": {
         "title": "Planet B",
-        "description": "Ein weiteres 2D-Animationsprojekt, das ich in After Effects umgesetzt habe. Dabei habe ich mit verschiedenen Animationstechniken experimentiert, um dem Planeten Leben einzuhauchen."
+        "description": "Der zweite Planet der Reihe. Hier habe ich verschiedene Animationstechniken in After Effects ausprobiert, um ihm Leben einzuhauchen."
       },
       "planet-z": {
         "title": "Planet Z",
-        "description": "Der dritte Planet in meiner kleinen Animationsserie. Jeder Planet hat seine eigene Persönlichkeit und Geschichte."
+        "description": "Der dritte Planet. Jeder in der Reihe hat seine eigene Persönlichkeit und Geschichte."
       },
       "tango-flyer": {
         "title": "Tango Flyer",
-        "description": "Meine Abschlussarbeit als Mediengestalter bestand darin, Flyer für eine Tanzschule zu entwerfen. Dabei sollte ich die vier zentralen Aspekte des Tangos visuell und gestalterisch in das Design einfließen lassen."
+        "description": "Meine Abschlussarbeit als Mediengestalter: eine Flyerserie für eine Tanzschule, die die vier zentralen Elemente des Tangos gestalterisch umsetzt."
       },
       "grinsekatze-playmat": {
         "title": "Grinsekatze Playmat",
-        "description": "Meine Freundin wollte unbedingt eine eigene Playmat für Disney Lorcana haben. Also habe ich ihr eine erstellt, die wir dann auch drucken lassen haben. Ich finde sie ist sehr schön geworden. Das Bild ist KI-generiert, aber ich habe es noch etwas in Photoshop angepasst und die Schrift und Bereiche hinzugefügt."
+        "description": "Eine eigene Spielmatte für Disney Lorcana, als Geschenk für meine Freundin, inzwischen auch gedruckt. Das Motiv ist KI-generiert; Bildbearbeitung, Typografie und Spielfelder habe ich in Photoshop gestaltet."
       },
       "taco-tuesday": {
         "title": "Taco Tuesday",
-        "description": "Aus Spaß habe ich diesem After-Effects-Tutorial gefolgt, weil ich die Idee einfach lustig fand. Es hat unglaublich viel Spaß gemacht, und ich bin mit dem Ergebnis richtig zufrieden."
+        "description": "Ein After-Effects-Tutorial, das ich einfach nachbauen musste, weil die Idee so lustig war. Hat großen Spaß gemacht."
       },
       "der-wachter-des-waldes": {
         "title": "Der Wächter des Waldes",
-        "description": "Ein weiteres Bild, das ich in Photoshop erstellt habe. Dabei habe ich versucht, einen Effekt nachzuahmen, den ich zuvor in einem anderen Artwork entdeckt hatte."
+        "description": "Ein Photoshop-Artwork, bei dem ich einen Effekt aus einem anderen Bild nachbauen wollte, um die Technik dahinter zu verstehen."
       },
       "paralax-zoom": {
-        "title": "Paralax Zoom",
-        "description": "Ein kurzer Clip, in dem ich einen Parallax-Effekt mit einem sanften Zoom kombiniert habe. Das Foto der jungen Frau stammt von meinem französischen Freund, der es mir freundlicherweise zur Verfügung gestellt hat."
+        "title": "Parallax Zoom",
+        "description": "Ein kurzer Clip, der einen Parallax-Effekt mit einem sanften Zoom verbindet. Das Foto hat mir ein befreundeter Fotograf aus Frankreich zur Verfügung gestellt."
       },
       "holzorb-am-himmel": {
         "title": "Holzorb am Himmel",
-        "description": "Eine kleine Photoshop-Spielerei, bei der ich mir unbedingt einen Hello-Kitty-Rucksack verpassen wollte, einfach nur zum Spaß."
+        "description": "Eine Photoshop-Spielerei aus reinem Spaß: Ich wollte mir unbedingt einen Hello-Kitty-Rucksack verpassen."
       },
       "spirit-of-skap": {
         "title": "Spirit of Skap",
-        "description": "So sollte ursprünglich der Manga heißen, an dem ein guter Freund und ich gearbeitet haben. Als kleinen Teaser hatten wir sogar eine kurze Animation geplant. Er hat die Zeichnungen erstellt und ich habe sie animiert. Leider haben wir das Projekt nach einem Streit aufgegeben, doch die Idee lebt nun in einem neuen Westria Projekt weiter."
+        "description": "Der Teaser zu einem Manga, den ein Freund und ich geplant hatten: Er hat gezeichnet, ich habe animiert. Das Projekt kam nie zu Ende, aber die Idee lebt in Westria weiter."
       },
       "erstes-pen-paper-logo": {
         "title": "Erstes Pen & Paper Logo",
-        "description": "Das erste Logo unserer Pen-&-Paper-Gruppe auf YouTube, inklusive einer kleinen Animation. Unsere Gruppe spielt schon seit Jahren zusammen und hat viele Abenteuer erlebt. Aus Neugier habe ich das Logo zusätzlich genutzt, um einen Audio-Visualizer zu erstellen."
+        "description": "Das erste Logo unserer Pen-&-Paper-Gruppe für YouTube, mit kleiner Animation. Aus Neugier habe ich daraus auch einen Audio-Visualizer gebaut."
       },
       "randwachen-truppe": {
         "title": "Randwachen Truppe",
-        "description": "Eine Animation, die alle Charaktere meiner Pen-&-Paper-Gruppe aus der Randwachen-Kampagne zeigt. Dieses Abenteuer läuft nun schon seit mehreren Jahren und hat im Laufe der Zeit viele spannende Veränderungen erlebt."
+        "description": "Eine Animation mit allen Figuren unserer Randwachen-Kampagne, die wir seit Jahren spielen und die sich mit der Gruppe immer weiterentwickelt."
       },
       "2021": {
         "title": "2021",
-        "description": "Ein kleines Design, das ich erstellt habe, um das neue Jahr zu begrüßen. Besonders die Farben gefallen mir sehr."
+        "description": "Ein kleines Neujahrsmotiv. Besonders die Farben gefallen mir bis heute."
       },
       "retusche": {
         "title": "Retusche",
-        "description": "Das Entfernen störender Objekte oder das Restaurieren alter Fotos gehört zu den Aufgaben, die mir besonders Spaß machen."
+        "description": "Störende Objekte entfernen und alte Fotos restaurieren: eine Arbeit, die mir richtig Spaß macht. Vorher und nachher im Vergleich."
       },
       "apfel": {
         "title": "Apfel",
-        "description": "Das war mein allererster Versuch, in Photoshop mit einem Grafiktablet zu zeichnen. Dabei habe ich die Grundlagen des digitalen Malens gelernt."
+        "description": "Mein allererster Versuch, mit Grafiktablett in Photoshop zu malen, und der Anfang meines digitalen Zeichnens."
       }
     },
     "threed": {
       "das-alchemielabor": {
         "title": "Das Alchemielabor",
-        "description": "Dies wurde mit Blender und dem Grease Pencil erstellt. Ein magisches Labor voller Tränke, Bücher, mystischer Gegenstände und versteckter Easter Eggs. Niemand weiß so genau, was der Alchemist hier wirklich braut."
+        "description": "Ein magisches Labor voller Tränke, Bücher und versteckter Easter Eggs, gebaut in Blender mit Grease Pencil. Was der Alchemist hier braut, weiß niemand so genau."
       },
       "das-dorf": {
         "title": "Das Dorf",
-        "description": "Auch dieses Motiv wurde mit Blender und dem Grease Pencil erstellt und zusätzlich animiert. Hier lebt der geheimnisvolle Alchemist, während die Dorfbewohner emsig das nächste Fest vorbereiten und das Dorf zum Leben erwacht."
+        "description": "Das Zuhause des Alchemisten, animiert in Blender mit Grease Pencil. Die Dorfbewohner bereiten gerade das nächste Fest vor."
       },
       "das-haus": {
         "title": "Das Haus",
-        "description": "Ein kleiner Teil des großen Dorfes. Besonders fasziniert mich die Kombination aus 3D-Design und 2D-Grease-Pencil-Elementen, die der Szene einen einzigartigen, lebendigen Look verleihen. In dem Haus serviert ein Frosch köstliches Gebäck."
+        "description": "Ein Ausschnitt aus dem Dorf, in dem ein Frosch Gebäck serviert. Mich fasziniert hier die Mischung aus 3D-Modellen und 2D-Grease-Pencil-Elementen."
       },
       "meine-eigene-trinkpackung": {
         "title": "Meine eigene Trinkpackung",
-        "description": "Ein 3D-Designprojekt für eine personalisierte Getränkeverpackung, erstellt in Blender."
+        "description": "Eine personalisierte Getränkeverpackung, modelliert und gerendert in Blender."
       },
       "coole-topfpflanzen": {
         "title": "Coole Topfpflanzen",
-        "description": "In dieser einfachen Szene habe ich mit verschiedenen Modifikatoren und Effekten experimentiert. Auf der linken Seite kommt ein Lichteffekt zum Einsatz, während die Blätter rechts verpixelt wurden."
+        "description": "Eine kleine Testszene für Modifikatoren und Effekte: links ein Lichteffekt, rechts verpixelte Blätter."
       },
       "lecker-schokokuchen": {
         "title": "Lecker Schokokuchen",
-        "description": "Mit 3D-Objekten und dem Grease Pencil habe ich hier ein leckeres Stück Schokokuchen gestaltet. Zusätzlich habe ich mit Outlines experimentiert, um einen ansprechenden Toon-Look zu erzeugen."
+        "description": "Ein Stück Schokokuchen aus 3D-Objekten und Grease Pencil, mit Outlines für einen Toon-Look."
       },
       "der-oger": {
         "title": "Der Oger",
-        "description": "Ich habe einen Kurs von Grant Abbitt verfolgt, um meine Fähigkeiten im Charakterdesign zu verbessern. Das Ergebnis ist ein stampfender Oger, der mich ein wenig an Shrek erinnert."
+        "description": "Entstanden in einem Charakterdesign-Kurs von Grant Abbitt: ein stampfender Oger, der ein bisschen an Shrek erinnert."
       },
       "orao-dust": {
         "title": "Orao Dust",
-        "description": "Einst der Hauptcharakter unseres Mangas. Ich habe versucht, ihn in 3D zu modellieren, doch das Projekt habe ich nicht weiterverfolgt. Trotzdem hat mir die Arbeit bis dahin viel Spaß gemacht."
+        "description": "Der ehemalige Hauptcharakter unseres Mangas als 3D-Modell. Fertig geworden ist er nie, Spaß gemacht hat er trotzdem."
       },
       "der-mecha": {
         "title": "Der Mecha",
-        "description": "Dieser Mecha entstand ebenfalls im Kurs, aus dem auch der Oger stammt. Dabei habe ich besonders mit Beleuchtung und Schattenwurf experimentiert, um die Wirkung des Modells zu verbessern."
-      },
-      "die-kleine-hütte": {
-        "title": "Die kleine Hütte",
-        "description": "Eine gemütliche, kleine Hütte im Low-Poly-Stil. Doch Vorsicht: In der umliegenden Dunkelheit könnte das Unerwartete lauern."
+        "description": "Aus demselben Kurs wie der Oger. Hier lag mein Fokus auf Beleuchtung und Schattenwurf."
       },
       "der-heldenbaum": {
         "title": "Der Heldenbaum",
-        "description": "Ein kleiner Baum mitten im dunklen Wald. Der letzte seiner Art. Das Licht der Abenddämmerung lässt sein Blätterkleid wie flammendes Feuer leuchten."
+        "description": "Der letzte seiner Art, mitten im dunklen Wald. Im Abendlicht leuchtet sein Laub wie Feuer."
       },
       "die-weite-ebene": {
         "title": "Die weite Ebene",
-        "description": "Eine weitläufige Landschaft mit sanften Hügeln, einer alten Ruine und ganz viel Gras. Wirklich, so viel Gras hatte ich in keiner Szene zuvor!"
+        "description": "Sanfte Hügel, eine alte Ruine und so viel Gras wie in keiner meiner Szenen davor."
       },
       "das-kamehaus": {
         "title": "Das Kamehaus",
-        "description": "Meine Liebe zu Animes hat mit Dragonball begonnen. Ich habe mir oft vorgestellt, wie es wohl wäre, im Haus von Muten Roshi zu leben. Genau deshalb habe ich diese Szene erstellt."
+        "description": "Mit Dragonball fing meine Liebe zu Anime an. Wie es wohl wäre, im Haus von Muten Roshi zu wohnen? Diese Szene ist meine Antwort."
       },
       "der-froschkrieger": {
         "title": "Der Froschkrieger",
-        "description": "Auf Instagram folge ich dem Künstler Robbiegoldieart, der eine coole Froschfigur geschaffen hat. Diese wollte ich unbedingt in 3D nachmodellieren und so entstand dieser Froschkrieger."
+        "description": "Ein Froschkrieger nach einer Figur des Künstlers Robbiegoldieart, die ich unbedingt in 3D umsetzen wollte."
       },
       "die-erste-tur": {
         "title": "Die erste Tür",
-        "description": "Als der NFT-Hype begann, wollte mein Bruder unbedingt mitmachen und wir haben gemeinsam Türen entworfen, die in verschiedene Welten führen. Diese hier ist die erste Tür unserer Reihe."
+        "description": "Die erste einer Reihe von Türen in andere Welten, die ich mit meinem Bruder entworfen habe."
       },
       "das-fliegende-auto": {
         "title": "Das fliegende Auto",
-        "description": "Dieses Projekt entstand im Rahmen eines Blender-Kurses, den ich sehr spannend fand. Das Auto habe ich komplett neu gestaltet und ihm einen schnittigen Look verpasst. Vorsicht, Stein!"
+        "description": "Entstanden in einem Blender-Kurs. Das Auto habe ich komplett neu gestaltet und ihm einen schnittigen Look gegeben. Vorsicht, Stein!"
       },
       "die-wurfel": {
         "title": "Die Würfel",
-        "description": "Als begeisterter Pen-&-Paper-Spieler liebe ich Würfel in allen Farben und Formen. Bei diesem Projekt habe ich versucht, sie so realistisch wie möglich darzustellen."
+        "description": "Als Pen-&-Paper-Fan liebe ich Würfel in allen Formen. Hier wollte ich sie so realistisch wie möglich rendern."
       },
       "die-unendliche-armee": {
         "title": "Die unendliche Armee",
-        "description": "Eine kleine Low-Poly-Armee aus verschiedenen Modellen, bereit für den Kampf. Mit After Effects habe ich einen scheinbar unendlichen Strom dieser Maschinen erschaffen."
+        "description": "Eine kleine Low-Poly-Armee, die ich in After Effects zu einem scheinbar endlosen Strom vervielfältigt habe."
       },
       "die-murmeln": {
         "title": "Die Murmeln",
-        "description": "Eines meiner ersten Projekte in Cinema4D. Ich liebe den Glanz der Perlen und fand es spannend, mit Kraftfeldern zu experimentieren."
+        "description": "Eines meiner ersten Cinema-4D-Projekte: glänzende Murmeln und erste Experimente mit Kraftfeldern."
       },
       "meine-initialen": {
         "title": "Meine Initialen",
-        "description": "Dieses coole Kunstwerk habe ich in Cinema4D erstellt. So stylisch habe ich meine Initialen bisher noch nie gesehen."
+        "description": "Meine Initialen als 3D-Typografie in Cinema 4D. So stylisch habe ich sie noch nie gesehen."
       },
       "der-donut": {
         "title": "Der Donut",
-        "description": "Fast jeder, der mit Blender startet, macht aus gutem Grund einen Donut. Ich liebe besonders die Waldmeister-Glasur mit den bunten Streuseln."
+        "description": "Fast jeder fängt mit Blender beim Donut an, und das aus gutem Grund. Meiner hat Waldmeister-Glasur und bunte Streusel."
+      },
+      "die-kleine-hutte": {
+        "title": "Die kleine Hütte",
+        "description": "Eine gemütliche Low-Poly-Hütte. Aber Vorsicht: In der Dunkelheit drumherum könnte etwas lauern."
       }
     },
     "gamedev": {
       "arkmon": {
         "title": "Arkmon",
-        "description": "Die Idee zu diesem Spiel kam mir in einem Traum, in dem ich ein Pokémon-ähnliches Spiel gespielt habe. Daraufhin habe ich versucht, diesen Traum in die Realität umzusetzen. Arkmon ist ein Pokémon-inspiriertes Spiel mit eigenen Kreaturen und Mechaniken, das ich in Unity entwickelt habe."
+        "description": "Mein eigenes Monster-RPG in Unity, entstanden aus einem Traum. Kämpfe laufen taktisch auf einem Raster, Attacken verändern das Spielfeld, und Dialoge verzweigen sich. Die Demo umfasst bereits Hauptmenü, Prolog, Partnerwahl, Burghof und erste Kämpfe. In Entwicklung."
       },
       "could-it-be-more-unreal": {
         "title": "Could It Be More Unreal?",
-        "description": "Dieses Projekt entstand für die IMI-Showtime. Unser Ziel war es, eine Gameplay-Demo in der damals brandneuen Unreal Engine 5 zu entwickeln und die neuesten Features zu präsentieren. Mein Fokus lag auf der Level-Architektur, wobei ich intensiv mit Megascans und dem Beleuchtungssystem Lumen gearbeitet habe."
+        "description": "Eine Gameplay-Demo für die IMI-Showtime in der damals brandneuen Unreal Engine 5. Ich war für die Level-Architektur zuständig und habe dabei intensiv mit Megascans und Lumen gearbeitet."
       },
       "dwarf-digger": {
         "title": "Dwarf Digger",
-        "description": "In diesem Spiel schlüpfen die Spieler in die Rolle einer Zwergin, die in einer Mine nach wertvollen Ressourcen gräbt. Dwarf Digger kombiniert Puzzle- und Strategie-Elemente: Nur wer seine Werkzeuge und Fähigkeiten clever einsetzt, erreicht die tiefsten Ebenen der Mine."
+        "description": "Als Zwergin gräbst du dich durch eine Mine voller Ressourcen. Puzzle trifft Strategie: Nur wer Werkzeuge und Fähigkeiten clever einsetzt, kommt ganz nach unten."
       },
       "escape-the-pandemic": {
         "title": "Escape The Pandemic",
-        "description": "Dieses mobile Spiel entstand während der Corona-Pandemie. Die Spieler erkunden das Level, indem sie ihr Handy bewegen, und müssen in einem Labor verschiedene Rätsel lösen, um das Gegenmittel gegen das Virus zu finden."
+        "description": "Ein Mobile-Game aus der Corona-Zeit: Durch Bewegen des Handys erkundest du ein Labor und löst Rätsel, um das Gegenmittel zu finden."
       },
       "gravity-galaxy": {
         "title": "Gravity Galaxy",
-        "description": "Dieser spielbare Prototyp entstand im Rahmen meiner Masterarbeit und untersucht die Möglichkeiten von Schwerkraft in einem intergalaktischen Setting. Inspiriert von Mario Galaxy war das Ziel, unterschiedliche Planetenformen zu erkunden."
+        "description": "Der spielbare Prototyp meiner Masterarbeit. Inspiriert von Mario Galaxy untersucht er, wie sich Schwerkraft auf unterschiedlich geformten Planeten anfühlt."
       },
       "hungry-games": {
         "title": "Hungry Games",
-        "description": "Dieses Multiplayer-Spiel wurde für die IMI-Showtime entwickelt. Bis zu 32 Spieler schlüpfen in die Rolle von Tieren, die sich mit Waffen und speziellen Fähigkeiten bekämpfen. Gewinner ist das Tier, das die meisten Gegner verspeist."
+        "description": "Ein Multiplayer-Spiel für die IMI-Showtime: Bis zu 32 Spieler kämpfen als Tiere mit Waffen und Spezialfähigkeiten. Wer die meisten Gegner frisst, gewinnt."
       },
       "my-first-rpg": {
         "title": "My First RPG",
-        "description": "Dieses Projekt entstand im Rahmen eines Kurses, den ich genutzt habe, um die Grundlagen der RPG-Entwicklung zu erlernen. Dabei habe ich zentrale Mechaniken wie Level-Ups, sammelbare Power-Ups und Leveltransitions umgesetzt und konnte so wertvolle Erfahrungen in der Spieleentwicklung sammeln."
+        "description": "Mein Einstieg in die RPG-Entwicklung im Rahmen eines Kurses, mit Level-ups, Power-ups und Levelübergängen."
       },
       "tank-raider": {
         "title": "Tank Raider",
-        "description": "Ein actionreiches Spiel, in dem die Spieler einen Panzer steuern, der sich durch ein Kampffeld voller feindlicher Panzer und mysteriöser Kreaturen kämpft. Dank der implementierten zufälligen Level-Generierung ist jedes Spiel ein neues Erlebnis."
+        "description": "Ein Action-Spiel, in dem du mit einem Panzer gegen feindliche Panzer und seltsame Kreaturen kämpfst. Zufällig generierte Level machen jede Runde anders."
       },
       "animals": {
         "title": "Animals",
-        "description": "Dieses Projekt war Teil meiner Bachelorarbeit und diente dazu, mein Wissen über Computerspiel-KI zu vertiefen. Die KI der Tiere verfügt über Eigenschaften wie Sichtfeld, Geruch und Hunger. Ihr Verhalten passt sich dynamisch an, etwa abhängig davon, wie sie sich fühlen oder wie der Wind weht."
+        "description": "Teil meiner Bachelorarbeit über Spiele-KI: Die Tiere haben Sichtfeld, Geruchssinn und Hunger und passen ihr Verhalten an ihren Zustand und sogar an den Wind an."
       }
     },
     "programming": {
       "pnp-planner": {
         "title": "PnP Planner",
-        "description": "Ein interaktiver Figma-Prototyp zur Planung und Verwaltung von Pen-&-Paper-Runden. Ich war von der Ideenfindung über die Konzeption bis hin zur finalen Umsetzung des Prototyps maßgeblich beteiligt."
+        "description": "Ein klickbarer Figma-Prototyp zur Planung von Pen-&-Paper-Runden. Von der Idee über die Konzeption bis zum fertigen Prototyp habe ich maßgeblich mitgearbeitet."
       },
       "spell-dashboard": {
-        "title": "Spell Dashboard",
-        "description": "Ein Dashboard-Projekt, an dem ich während meiner Zeit beim Fraunhofer Institut mitgearbeitet habe. Mit diesem Tool können individuelle Widgets erstellt werden, um Sensordaten in Echtzeit zu visualisieren. Zudem ermöglicht es die Koordination und Mobilisierung freiwilliger Ersthelfer in Gefahrensituationen."
+        "title": "SPELL Dashboard",
+        "description": "Ein Dashboard, an dem ich am Fraunhofer-Institut mitgearbeitet habe: Widgets visualisieren Sensordaten in Echtzeit und helfen, freiwillige Ersthelfer in Gefahrenlagen zu koordinieren. Die Bilder zeigen frühe Mockups."
       },
       "meine-webseite": {
         "title": "Meine Webseite",
-        "description": "Meine Portfolio-Webseite, entwickelt mit React und Bootstrap. Sie zeigt meine Projekte aus 3D-Design, Programmierung und digitaler Kunst sowie interaktive Galerien."
+        "description": "Diese Seite, gebaut mit React und Bootstrap, zweisprachig und mit einer persönlichen und einer professionellen Variante."
       },
       "password-manager": {
         "title": "Password Manager",
-        "description": "Ein Webprojekt zur sicheren Verwaltung von Passwörtern, inklusive Verschlüsselung und sicherer Speicherung. Die Implementierung erfolgte mit Angular für das Frontend und Firebase für die Datenbankanbindung."
+        "description": "Eine Webanwendung zur sicheren Verwaltung von Passwörtern mit Verschlüsselung, Angular im Frontend und Firebase als Datenbank."
       },
       "drum-kit": {
         "title": "Drum Kit",
-        "description": "Ein interaktives Web-Drum-Kit, mit dem Nutzer verschiedene Schlagzeug-Sounds spielen, kombinieren und eigene Beats ausprobieren können."
+        "description": "Ein Schlagzeug im Browser: Sounds per Klick oder Tastatur spielen und eigene Beats ausprobieren."
       },
       "tindog": {
         "title": "TinDog",
-        "description": "Dieses Projekt entstand als Übung, um meine Frontend-Fähigkeiten zu verbessern. Die Webseite wurde komplett mit HTML und CSS nachgebaut, ohne Frameworks oder zusätzliche Tools. Dabei lag mein Fokus auf sauberem Code."
+        "description": "Eine Übungsseite für mein Frontend-Handwerk, komplett in HTML und CSS ohne Frameworks, mit Fokus auf sauberem Code."
       },
       "family-tracker": {
         "title": "Family Tracker",
-        "description": "Eine Web-App zur Visualisierung besuchter Länder auf einer interaktiven Weltkarte. Nutzer können durch Eingabe eines Landes dieses farbig markieren lassen, um bereits besuchte Länder zu tracken. Die Anwendung unterstützt mehrere Benutzerprofile und speichert alle Daten persistent in einer PostgreSQL-Datenbank. Entwickelt mit Node.js und PostgreSQL."
+        "description": "Eine Web-App, die besuchte Länder auf einer Weltkarte markiert, mit mehreren Profilen und dauerhafter Speicherung. Gebaut mit Node.js und PostgreSQL."
+      },
+      "druckmanufaktur-stendal": {
+        "title": "Druckmanufaktur Stendal",
+        "description": "Ein Webseiten-Entwurf für die Druckerei meines Vaters: klare Struktur für Leistungen, Abschlussarbeiten und Öffnungszeiten, kräftige Typografie und ein direkter Draht per Telefon oder E-Mail."
+      }
+    },
+    "pnp": {
+      "vier-meere-eigene-wege": {
+        "title": "Vier Meere, eigene Wege",
+        "description": "Die Leseseite unserer Piraten-Kampagne: Seekarte, Schiff mit Posten, Chronik und Steckbriefe der Crew, die beim Öffnen wie frisch angeschlagene Fahndungsplakate an die Wand klatschen. Jede Sitzung schreibt die Seite weiter."
+      },
+      "die-winterkonigin": {
+        "title": "Die Winterkönigin",
+        "description": "Ein lebendes Kampagnenbuch mit Tag- und Nachtansichten der Orte, Charakterbögen, Register, Zauberverzeichnis und Kalender. Neue Szenen sind markiert, bis man sie gelesen hat."
+      },
+      "runenherrscher": {
+        "title": "Runenherrscher",
+        "description": "Die Leseseite unserer Runenherrscher-Runde mit Orten, Figurenporträts, Karten zu den Dungeons und einem Archiv aller bisherigen Sitzungen."
+      },
+      "agenten-der-randwache": {
+        "title": "Agenten der Randwache",
+        "description": "Unsere längste Kampagne als Leseseite: Figuren, Beziehungsnetz und eine Geschichte, die seit Jahren mit der Gruppe wächst."
+      },
+      "detektiv-gute-fee": {
+        "title": "Es war einmal … Detektiv Gute Fee",
+        "description": "Mein Roman in Arbeit, ein Märchen-Noir: Nach allen Happy Ends ist Märchenland satt und langweilig, bis die Gute Fee, inzwischen eine griesgrämige, zigarrerauchende Detektivin, ihren ersten echten Fall bekommt. Ernst im Kern, ulkig im Drumherum."
       }
     }
   },

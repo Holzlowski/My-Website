@@ -3,6 +3,7 @@ import { designProjects } from '../data/designProjects';
 import { threeDProjects } from '../data/threeDProjects';
 import { gameDevelopmentProjects } from '../data/gameDevelopmentProjects';
 import { programmingProjects } from '../data/programmingProjects';
+import { penAndPaperProjects } from '../data/penAndPaperProjects';
 
 export const useTranslatedProjects = () => {
   const { t } = useTranslation();
@@ -30,6 +31,7 @@ export const useTranslatedProjects = () => {
     designProjects: designProjects.map(project => translateProject(project, 'design')),
     threeDProjects: threeDProjects.map(project => translateProject(project, 'threed')),
     gameDevelopmentProjects: gameDevelopmentProjects.map(project => translateProject(project, 'gamedev')),
-    programmingProjects: programmingProjects.map(project => translateProject(project, 'programming'))
+    programmingProjects: programmingProjects.map(project => translateProject(project, 'programming')),
+    penAndPaperProjects: penAndPaperProjects.map(project => translateProject(project, 'pnp'))
   };
 };

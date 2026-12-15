@@ -31,7 +31,18 @@ const proCopy = {
         { tag: 'Teamprojekt · Fraunhofer FOKUS', title: 'SPELL Dashboard', text: 'Widget-basiertes Dashboard zur Visualisierung von Sensordaten und zur Koordination freiwilliger Ersthelfer. Ich habe an der Oberfläche mitgearbeitet; die Bilder zeigen frühe Mockups.', to: '/Programming' },
         { tag: 'Eigenes Projekt · Angular', title: 'Password Manager', text: 'Verschlüsselte Passwortverwaltung mit Angular-Frontend und Firebase.', to: '/Programming' },
         { tag: 'Eigenes Spiel · Unity', title: 'Arkmon', text: 'Monster-RPG mit taktischen Kämpfen auf einem Raster, verzweigten Dialogen und Attacken, die das Spielfeld verändern. In Entwicklung.', to: '/Game-Development' },
+        { tag: 'Webseite · Familienbetrieb', title: 'Druckmanufaktur Stendal', text: 'Neuer Webauftritt für die Druckerei meines Vaters: Produkte, Veredelungen und ein klarer Weg zur Anfrage. Ruhig, warm und mobil gut lesbar.', to: '/Programming' },
         { tag: 'UX-Prototyp · Figma', title: 'PnP Planner', text: 'Klickbarer Prototyp zur Planung von Pen-&-Paper-Runden, von der Idee bis zum fertigen Flow.', to: '/Programming' },
+        { tag: 'Schreiben · Roman in Arbeit', title: 'Detektiv Gute Fee', text: 'Ein Märchen-Noir: Die gute Fee ermittelt dort, wo die Geschichten nicht gut ausgehen. Mein eigenes Schreibprojekt.', to: '/Pen-and-Paper' },
+      ],
+    },
+    nda: {
+      kicker: 'Unter NDA',
+      title: 'Weitere Kundenprojekte',
+      lead: 'Einige meiner Arbeiten laufen unter Verschwiegenheitsvereinbarung. Deshalb hier nur das Grobe, ohne Kunden, Screenshots oder Interna.',
+      items: [
+        { tag: 'Augenoptik', title: 'Konfigurator & KI-gestützte Zentrierung', text: 'Webbasierter Konfigurator für Brillengläser und ein KI-gestützter Ablauf, der Messungen für die Glaszentrierung unterstützt.', stack: ['TypeScript', 'Web-Frontend', 'Computer Vision', 'PyTorch'] },
+        { tag: 'Druck & Produktion', title: 'Automatisierung der Druckvorstufe', text: 'Automatisierte Produktionsabläufe für einen Druckdienstleister: Aufträge laufen ohne Handarbeit von der Annahme bis zur Maschine, inklusive Monitoring.', stack: ['Enfocus Switch', 'Node.js', 'REST-APIs', 'Monitoring'] },
       ],
     },
     reader: {
@@ -48,7 +59,8 @@ const proCopy = {
         ['Register', 'Orte, Figuren und Begriffe mit Querverweisen.'],
         ['Beziehungsnetz', 'Wer kennt wen, wer schuldet wem etwas, visuell dargestellt.'],
       ],
-      note: 'Die Vorschau zeigt eine erfundene Beispielkampagne. Die echten Seiten gehören den laufenden Runden und bleiben bei den Spielenden.',
+      note: 'Ausschnitt aus der Crew-Seite einer One-Piece-Kampagne: Neue Steckbriefe klatschen an die Wand, sobald man hinscrollt. Handlung und Inhalte der laufenden Runden bleiben bei den Spielenden.',
+      showcase: { replay: 'Nochmal anschlagen', looks: 'Jede Kampagne bekommt ihren eigenen Look', more: 'Alle Leseseiten ansehen →' },
       demo: {
         title: 'Die Glocke von Nebelfurt',
         chapter: 'Kapitel 3',
@@ -111,7 +123,18 @@ const proCopy = {
         { tag: 'Team project · Fraunhofer FOKUS', title: 'SPELL Dashboard', text: 'Widget-based dashboard for visualising sensor data and coordinating volunteer first responders. I contributed to the interface; images show early mockups.', to: '/Programming' },
         { tag: 'Own project · Angular', title: 'Password Manager', text: 'Encrypted password management with an Angular frontend and Firebase.', to: '/Programming' },
         { tag: 'Own game · Unity', title: 'Arkmon', text: 'Monster RPG with tactical grid battles, branching dialogue and attacks that reshape the battlefield. In development.', to: '/Game-Development' },
+        { tag: 'Website · Family business', title: 'Druckmanufaktur Stendal', text: 'New website for my father’s print shop: products, finishes and a clear path to a quote. Calm, warm and easy to read on mobile.', to: '/Programming' },
         { tag: 'UX prototype · Figma', title: 'PnP Planner', text: 'Clickable prototype for planning tabletop sessions, from idea to finished flow.', to: '/Programming' },
+        { tag: 'Writing · Novel in progress', title: 'Detective Good Fairy', text: 'A fairy-tale noir: the good fairy investigates where stories don’t end happily. My own writing project.', to: '/Pen-and-Paper' },
+      ],
+    },
+    nda: {
+      kicker: 'Under NDA',
+      title: 'More client work',
+      lead: 'Some of my work is covered by non-disclosure agreements. So here is just the outline, without clients, screenshots or internals.',
+      items: [
+        { tag: 'Eyewear', title: 'Configurator & AI-assisted centring', text: 'Web-based configurator for spectacle lenses and an AI-assisted flow that supports measurements for lens centring.', stack: ['TypeScript', 'Web frontend', 'Computer vision', 'PyTorch'] },
+        { tag: 'Print & production', title: 'Prepress automation', text: 'Automated production workflows for a print service provider: jobs run hands-free from intake to press, monitoring included.', stack: ['Enfocus Switch', 'Node.js', 'REST APIs', 'Monitoring'] },
       ],
     },
     reader: {
@@ -128,7 +151,8 @@ const proCopy = {
         ['Index', 'Places, people and terms with cross-references.'],
         ['Relationship web', 'Who knows whom and who owes whom, shown visually.'],
       ],
-      note: 'The preview shows a made-up sample campaign. The real pages belong to the running groups and stay with the players.',
+      note: 'Taken from the crew page of a One Piece campaign: new wanted posters slap onto the wall as you scroll to them. Plot and contents of the running campaigns stay with the players.',
+      showcase: { replay: 'Slap them up again', looks: 'Every campaign gets its own look', more: 'See all reader pages →' },
       demo: {
         title: 'The Bell of Mistford',
         chapter: 'Chapter 3',

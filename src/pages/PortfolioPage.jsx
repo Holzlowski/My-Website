@@ -27,7 +27,8 @@ PortfolioPage.propTypes = {
         'programmingProjects',
         'gameDevelopmentProjects', 
         'designProjects',
-        'threeDProjects'
+        'threeDProjects',
+        'penAndPaperProjects'
     ]).isRequired,
     translationKey: PropTypes.string.isRequired,
     cardsPerRow: PropTypes.number

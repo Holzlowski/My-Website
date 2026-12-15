@@ -1,0 +1,4 @@
+.pnp-wall { position: relative; background-size: cover; background-position: center; padding: 110px 16px 40px; isolation: isolate; }
+.pnp-wall::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(8, 16, 26, .55), rgba(8, 16, 26, .85)); }
+.pnp-wall-inner { max-width: 860px; margin: 0 auto; text-align: center; }
+.pnp-wall-kicker { color: #e7c891; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; margin-bottom: 22px; }

@@ -40,6 +40,7 @@ function NavigationBar() {
                         <Nav.Link as={Link} to="/Game-Development" onClick={handleNavClick}>{t('navigation.gamedev')}</Nav.Link>
                         <Nav.Link as={Link} to="/DigitalArt" onClick={handleNavClick}>{t('navigation.digitalart')}</Nav.Link>
                         <Nav.Link as={Link} to="/3D-Design" onClick={handleNavClick}>{t('navigation.3ddesign')}</Nav.Link>
+                        <Nav.Link as={Link} to="/Pen-and-Paper" onClick={handleNavClick}>{t('navigation.pnp')}</Nav.Link>
                         <Nav.Link as={Link} to="/Westria" onClick={handleNavClick}>{t('navigation.westria')}</Nav.Link>
                     </Nav>
                     <Nav.Link as={Link} to="/" onClick={handleNavClick} className="pro-view-link">{t('navigation.proView')}</Nav.Link>

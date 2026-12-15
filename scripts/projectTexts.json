@@ -1,0 +1,652 @@
+{
+  "design": {
+    "double-exposure": {
+      "de": [
+        "Double Exposure",
+        "Zwei Fotos, ein Motiv: Bei diesem Double-Exposure-Effekt verschmilzt ein Porträt mit einem Wald. Bei meinem Namen war das Motiv ja quasi vorgegeben. Umgesetzt in Photoshop."
+      ],
+      "en": [
+        "Double Exposure",
+        "Two photos, one image: in this double-exposure piece a portrait blends into a forest. With a surname like mine, the motif chose itself. Made in Photoshop."
+      ]
+    },
+    "ragna-holzbrock": {
+      "de": [
+        "Ragna Holzbrock",
+        "Nach ein paar Staffeln „Vikings“ wollte ich selbst Teil dieser Welt sein. Also habe ich mich in Photoshop kurzerhand zum Wikinger gemacht."
+      ],
+      "en": [
+        "Ragna Holzbrock",
+        "After a few seasons of “Vikings” I wanted to be part of that world. So I turned myself into a Viking in Photoshop."
+      ]
+    },
+    "ich": {
+      "de": [
+        "Ich",
+        "Ein Foto aus meinem Praktikum in Amsterdam, in Photoshop nachbearbeitet, um Farben und Stimmung herauszuarbeiten."
+      ],
+      "en": [
+        "Me",
+        "A photo from my internship in Amsterdam, retouched in Photoshop to bring out colour and mood."
+      ]
+    },
+    "god-of-holz": {
+      "de": [
+        "God of Holz",
+        "Ein Freund und ich sind große Fans von „God of War“. Also haben wir unsere eigene Version erzählt, mit uns in den Hauptrollen. Composing in Photoshop."
+      ],
+      "en": [
+        "God of Holz",
+        "A friend and I are huge “God of War” fans, so we told our own version with ourselves in the lead roles. Composited in Photoshop."
+      ]
+    },
+    "jelly-ghosts": {
+      "de": [
+        "Jelly Ghosts",
+        "Leuchtende Geisterquallen, in Photoshop illustriert. Inspiriert von einer Szene aus „Die Legende von Korra“."
+      ],
+      "en": [
+        "Jelly Ghosts",
+        "Glowing ghost jellyfish illustrated in Photoshop, inspired by a scene from “The Legend of Korra”."
+      ]
+    },
+    "eisen-holz": {
+      "de": [
+        "Eisen Holz",
+        "Ein Bild aus der Zeit, in der Halil und ich zusammen an unserem Manga gearbeitet haben. Ich vermisse diese Zeit. Halil, falls du das liest: Komm zurück 😂"
+      ],
+      "en": [
+        "Iron Wood",
+        "A piece from the days when Halil and I worked on our manga together. I miss those days. Halil, if you’re reading this: come back 😂"
+      ]
+    },
+    "planet-a": {
+      "de": [
+        "Planet A",
+        "Der erste Planet meiner kleinen Animationsreihe. Er wirkt räumlich, ist aber komplett in 2D gestaltet und in After Effects animiert."
+      ],
+      "en": [
+        "Planet A",
+        "The first planet in my small animation series. It looks three-dimensional but is entirely 2D, animated in After Effects."
+      ]
+    },
+    "planet-b": {
+      "de": [
+        "Planet B",
+        "Der zweite Planet der Reihe. Hier habe ich verschiedene Animationstechniken in After Effects ausprobiert, um ihm Leben einzuhauchen."
+      ],
+      "en": [
+        "Planet B",
+        "The second planet in the series, where I tried out different After Effects animation techniques to bring it to life."
+      ]
+    },
+    "planet-z": {
+      "de": [
+        "Planet Z",
+        "Der dritte Planet. Jeder in der Reihe hat seine eigene Persönlichkeit und Geschichte."
+      ],
+      "en": [
+        "Planet Z",
+        "The third planet. Each one in the series has its own personality and story."
+      ]
+    },
+    "tango-flyer": {
+      "de": [
+        "Tango Flyer",
+        "Meine Abschlussarbeit als Mediengestalter: eine Flyerserie für eine Tanzschule, die die vier zentralen Elemente des Tangos gestalterisch umsetzt."
+      ],
+      "en": [
+        "Tango Flyers",
+        "My final project as a media designer: a flyer series for a dance school that translates the four core elements of tango into design."
+      ]
+    },
+    "grinsekatze-playmat": {
+      "de": [
+        "Grinsekatze Playmat",
+        "Eine eigene Spielmatte für Disney Lorcana, als Geschenk für meine Freundin, inzwischen auch gedruckt. Das Motiv ist KI-generiert; Bildbearbeitung, Typografie und Spielfelder habe ich in Photoshop gestaltet."
+      ],
+      "en": [
+        "Cheshire Cat Playmat",
+        "A custom Disney Lorcana playmat, made as a gift for my girlfriend and since printed. The artwork is AI-generated; I did the retouching, typography and play zones in Photoshop."
+      ]
+    },
+    "taco-tuesday": {
+      "de": [
+        "Taco Tuesday",
+        "Ein After-Effects-Tutorial, das ich einfach nachbauen musste, weil die Idee so lustig war. Hat großen Spaß gemacht."
+      ],
+      "en": [
+        "Taco Tuesday",
+        "An After Effects tutorial I simply had to follow because the idea was so funny. Great fun to make."
+      ]
+    },
+    "der-wachter-des-waldes": {
+      "de": [
+        "Der Wächter des Waldes",
+        "Ein Photoshop-Artwork, bei dem ich einen Effekt aus einem anderen Bild nachbauen wollte, um die Technik dahinter zu verstehen."
+      ],
+      "en": [
+        "Guardian of the Forest",
+        "A Photoshop piece where I recreated an effect I’d seen in another artwork to understand the technique behind it."
+      ]
+    },
+    "paralax-zoom": {
+      "de": [
+        "Parallax Zoom",
+        "Ein kurzer Clip, der einen Parallax-Effekt mit einem sanften Zoom verbindet. Das Foto hat mir ein befreundeter Fotograf aus Frankreich zur Verfügung gestellt."
+      ],
+      "en": [
+        "Parallax Zoom",
+        "A short clip combining a parallax effect with a gentle zoom. The photo was kindly provided by a photographer friend from France."
+      ]
+    },
+    "holzorb-am-himmel": {
+      "de": [
+        "Holzorb am Himmel",
+        "Eine Photoshop-Spielerei aus reinem Spaß: Ich wollte mir unbedingt einen Hello-Kitty-Rucksack verpassen."
+      ],
+      "en": [
+        "Holzorb in the Sky",
+        "A Photoshop bit of fun: I really wanted to give myself a Hello Kitty backpack."
+      ]
+    },
+    "spirit-of-skap": {
+      "de": [
+        "Spirit of Skap",
+        "Der Teaser zu einem Manga, den ein Freund und ich geplant hatten: Er hat gezeichnet, ich habe animiert. Das Projekt kam nie zu Ende, aber die Idee lebt in Westria weiter."
+      ],
+      "en": [
+        "Spirit of Skap",
+        "The teaser for a manga a friend and I had planned: he drew, I animated. The project was never finished, but the idea lives on in Westria."
+      ]
+    },
+    "erstes-pen-paper-logo": {
+      "de": [
+        "Erstes Pen & Paper Logo",
+        "Das erste Logo unserer Pen-&-Paper-Gruppe für YouTube, mit kleiner Animation. Aus Neugier habe ich daraus auch einen Audio-Visualizer gebaut."
+      ],
+      "en": [
+        "First Tabletop Logo",
+        "The first logo for our tabletop group’s YouTube channel, with a small animation. Out of curiosity I also turned it into an audio visualiser."
+      ]
+    },
+    "randwachen-truppe": {
+      "de": [
+        "Randwachen Truppe",
+        "Eine Animation mit allen Figuren unserer Randwachen-Kampagne, die wir seit Jahren spielen und die sich mit der Gruppe immer weiterentwickelt."
+      ],
+      "en": [
+        "The Randwache Crew",
+        "An animation featuring every character from our Randwache campaign, which we have been playing for years and which keeps evolving with the group."
+      ]
+    },
+    "2021": {
+      "de": [
+        "2021",
+        "Ein kleines Neujahrsmotiv. Besonders die Farben gefallen mir bis heute."
+      ],
+      "en": [
+        "2021",
+        "A small New Year’s design. I still love the colours."
+      ]
+    },
+    "retusche": {
+      "de": [
+        "Retusche",
+        "Störende Objekte entfernen und alte Fotos restaurieren: eine Arbeit, die mir richtig Spaß macht. Vorher und nachher im Vergleich."
+      ],
+      "en": [
+        "Retouching",
+        "Removing distractions and restoring old photos is work I genuinely enjoy. Before and after."
+      ]
+    },
+    "apfel": {
+      "de": [
+        "Apfel",
+        "Mein allererster Versuch, mit Grafiktablett in Photoshop zu malen, und der Anfang meines digitalen Zeichnens."
+      ],
+      "en": [
+        "Apple",
+        "My very first attempt at painting in Photoshop with a drawing tablet, and the start of my digital painting."
+      ]
+    }
+  },
+  "threed": {
+    "das-alchemielabor": {
+      "de": [
+        "Das Alchemielabor",
+        "Ein magisches Labor voller Tränke, Bücher und versteckter Easter Eggs, gebaut in Blender mit Grease Pencil. Was der Alchemist hier braut, weiß niemand so genau."
+      ],
+      "en": [
+        "The Alchemy Lab",
+        "A magical lab full of potions, books and hidden easter eggs, built in Blender with Grease Pencil. Nobody quite knows what the alchemist is brewing."
+      ]
+    },
+    "das-dorf": {
+      "de": [
+        "Das Dorf",
+        "Das Zuhause des Alchemisten, animiert in Blender mit Grease Pencil. Die Dorfbewohner bereiten gerade das nächste Fest vor."
+      ],
+      "en": [
+        "The Village",
+        "The alchemist’s home, animated in Blender with Grease Pencil. The villagers are busy preparing the next festival."
+      ]
+    },
+    "das-haus": {
+      "de": [
+        "Das Haus",
+        "Ein Ausschnitt aus dem Dorf, in dem ein Frosch Gebäck serviert. Mich fasziniert hier die Mischung aus 3D-Modellen und 2D-Grease-Pencil-Elementen."
+      ],
+      "en": [
+        "The House",
+        "A corner of the village where a frog serves pastries. What I love here is the mix of 3D models and 2D Grease Pencil elements."
+      ]
+    },
+    "meine-eigene-trinkpackung": {
+      "de": [
+        "Meine eigene Trinkpackung",
+        "Eine personalisierte Getränkeverpackung, modelliert und gerendert in Blender."
+      ],
+      "en": [
+        "My Own Drink Carton",
+        "A personalised drink carton, modelled and rendered in Blender."
+      ]
+    },
+    "coole-topfpflanzen": {
+      "de": [
+        "Coole Topfpflanzen",
+        "Eine kleine Testszene für Modifikatoren und Effekte: links ein Lichteffekt, rechts verpixelte Blätter."
+      ],
+      "en": [
+        "Cool Potted Plants",
+        "A small test scene for modifiers and effects: a light effect on the left, pixelated leaves on the right."
+      ]
+    },
+    "lecker-schokokuchen": {
+      "de": [
+        "Lecker Schokokuchen",
+        "Ein Stück Schokokuchen aus 3D-Objekten und Grease Pencil, mit Outlines für einen Toon-Look."
+      ],
+      "en": [
+        "Tasty Chocolate Cake",
+        "A slice of chocolate cake made from 3D objects and Grease Pencil, with outlines for a toon look."
+      ]
+    },
+    "der-oger": {
+      "de": [
+        "Der Oger",
+        "Entstanden in einem Charakterdesign-Kurs von Grant Abbitt: ein stampfender Oger, der ein bisschen an Shrek erinnert."
+      ],
+      "en": [
+        "The Ogre",
+        "Made in a character design course by Grant Abbitt: a stomping ogre with a hint of Shrek."
+      ]
+    },
+    "orao-dust": {
+      "de": [
+        "Orao Dust",
+        "Der ehemalige Hauptcharakter unseres Mangas als 3D-Modell. Fertig geworden ist er nie, Spaß gemacht hat er trotzdem."
+      ],
+      "en": [
+        "Orao Dust",
+        "The former lead character of our manga as a 3D model. He was never finished, but he was fun to make."
+      ]
+    },
+    "der-mecha": {
+      "de": [
+        "Der Mecha",
+        "Aus demselben Kurs wie der Oger. Hier lag mein Fokus auf Beleuchtung und Schattenwurf."
+      ],
+      "en": [
+        "The Mecha",
+        "From the same course as the ogre, with a focus on lighting and shadows."
+      ]
+    },
+    "der-heldenbaum": {
+      "de": [
+        "Der Heldenbaum",
+        "Der letzte seiner Art, mitten im dunklen Wald. Im Abendlicht leuchtet sein Laub wie Feuer."
+      ],
+      "en": [
+        "The Hero Tree",
+        "The last of its kind, deep in a dark forest. In the evening light its leaves glow like fire."
+      ]
+    },
+    "die-weite-ebene": {
+      "de": [
+        "Die weite Ebene",
+        "Sanfte Hügel, eine alte Ruine und so viel Gras wie in keiner meiner Szenen davor."
+      ],
+      "en": [
+        "The Wide Plains",
+        "Rolling hills, an old ruin and more grass than in any scene I had made before."
+      ]
+    },
+    "das-kamehaus": {
+      "de": [
+        "Das Kamehaus",
+        "Mit Dragonball fing meine Liebe zu Anime an. Wie es wohl wäre, im Haus von Muten Roshi zu wohnen? Diese Szene ist meine Antwort."
+      ],
+      "en": [
+        "Kame House",
+        "Dragon Ball is where my love for anime began. What would it be like to live in Master Roshi’s house? This scene is my answer."
+      ]
+    },
+    "der-froschkrieger": {
+      "de": [
+        "Der Froschkrieger",
+        "Ein Froschkrieger nach einer Figur des Künstlers Robbiegoldieart, die ich unbedingt in 3D umsetzen wollte."
+      ],
+      "en": [
+        "The Frog Warrior",
+        "A frog warrior based on a character by the artist Robbiegoldieart that I really wanted to bring into 3D."
+      ]
+    },
+    "die-erste-tur": {
+      "de": [
+        "Die erste Tür",
+        "Die erste einer Reihe von Türen in andere Welten, die ich mit meinem Bruder entworfen habe."
+      ],
+      "en": [
+        "The First Door",
+        "The first in a series of doors to other worlds that I designed with my brother."
+      ]
+    },
+    "das-fliegende-auto": {
+      "de": [
+        "Das fliegende Auto",
+        "Entstanden in einem Blender-Kurs. Das Auto habe ich komplett neu gestaltet und ihm einen schnittigen Look gegeben. Vorsicht, Stein!"
+      ],
+      "en": [
+        "The Flying Car",
+        "Made during a Blender course. I redesigned the car from scratch and gave it a sleek look. Watch out for that rock!"
+      ]
+    },
+    "die-wurfel": {
+      "de": [
+        "Die Würfel",
+        "Als Pen-&-Paper-Fan liebe ich Würfel in allen Formen. Hier wollte ich sie so realistisch wie möglich rendern."
+      ],
+      "en": [
+        "The Dice",
+        "As a tabletop fan I love dice of every shape. Here I tried to render them as realistically as possible."
+      ]
+    },
+    "die-unendliche-armee": {
+      "de": [
+        "Die unendliche Armee",
+        "Eine kleine Low-Poly-Armee, die ich in After Effects zu einem scheinbar endlosen Strom vervielfältigt habe."
+      ],
+      "en": [
+        "The Endless Army",
+        "A small low-poly army that I multiplied into a seemingly endless stream in After Effects."
+      ]
+    },
+    "die-murmeln": {
+      "de": [
+        "Die Murmeln",
+        "Eines meiner ersten Cinema-4D-Projekte: glänzende Murmeln und erste Experimente mit Kraftfeldern."
+      ],
+      "en": [
+        "The Marbles",
+        "One of my first Cinema 4D projects: shiny marbles and first experiments with force fields."
+      ]
+    },
+    "meine-initialen": {
+      "de": [
+        "Meine Initialen",
+        "Meine Initialen als 3D-Typografie in Cinema 4D. So stylisch habe ich sie noch nie gesehen."
+      ],
+      "en": [
+        "My Initials",
+        "My initials as 3D typography in Cinema 4D. They’ve never looked this stylish."
+      ]
+    },
+    "der-donut": {
+      "de": [
+        "Der Donut",
+        "Fast jeder fängt mit Blender beim Donut an, und das aus gutem Grund. Meiner hat Waldmeister-Glasur und bunte Streusel."
+      ],
+      "en": [
+        "The Donut",
+        "Almost everyone starts Blender with the donut, and for good reason. Mine has woodruff glaze and colourful sprinkles."
+      ]
+    },
+    "die-kleine-hutte": {
+      "de": [
+        "Die kleine Hütte",
+        "Eine gemütliche Low-Poly-Hütte. Aber Vorsicht: In der Dunkelheit drumherum könnte etwas lauern."
+      ],
+      "en": [
+        "The Little Hut",
+        "A cosy low-poly hut. But careful: something might be lurking in the dark around it."
+      ]
+    }
+  },
+  "gamedev": {
+    "arkmon": {
+      "de": [
+        "Arkmon",
+        "Mein eigenes Monster-RPG in Unity, entstanden aus einem Traum. Kämpfe laufen taktisch auf einem Raster, Attacken verändern das Spielfeld, und Dialoge verzweigen sich. Die Demo umfasst bereits Hauptmenü, Prolog, Partnerwahl, Burghof und erste Kämpfe. In Entwicklung."
+      ],
+      "en": [
+        "Arkmon",
+        "My own monster RPG in Unity, born from a dream. Battles are tactical and grid-based, attacks reshape the battlefield and dialogue branches. The demo already includes the main menu, prologue, partner choice, castle courtyard and first battles. In development."
+      ]
+    },
+    "could-it-be-more-unreal": {
+      "de": [
+        "Could It Be More Unreal?",
+        "Eine Gameplay-Demo für die IMI-Showtime in der damals brandneuen Unreal Engine 5. Ich war für die Level-Architektur zuständig und habe dabei intensiv mit Megascans und Lumen gearbeitet."
+      ],
+      "en": [
+        "Could It Be More Unreal?",
+        "A gameplay demo for the IMI Showtime in the then brand-new Unreal Engine 5. I was responsible for level architecture, working extensively with Megascans and Lumen."
+      ]
+    },
+    "dwarf-digger": {
+      "de": [
+        "Dwarf Digger",
+        "Als Zwergin gräbst du dich durch eine Mine voller Ressourcen. Puzzle trifft Strategie: Nur wer Werkzeuge und Fähigkeiten clever einsetzt, kommt ganz nach unten."
+      ],
+      "en": [
+        "Dwarf Digger",
+        "As a dwarf you dig through a mine full of resources. Puzzle meets strategy: only clever use of tools and skills gets you to the bottom."
+      ]
+    },
+    "escape-the-pandemic": {
+      "de": [
+        "Escape The Pandemic",
+        "Ein Mobile-Game aus der Corona-Zeit: Durch Bewegen des Handys erkundest du ein Labor und löst Rätsel, um das Gegenmittel zu finden."
+      ],
+      "en": [
+        "Escape The Pandemic",
+        "A mobile game from the pandemic years: move your phone to explore a lab and solve puzzles to find the cure."
+      ]
+    },
+    "gravity-galaxy": {
+      "de": [
+        "Gravity Galaxy",
+        "Der spielbare Prototyp meiner Masterarbeit. Inspiriert von Mario Galaxy untersucht er, wie sich Schwerkraft auf unterschiedlich geformten Planeten anfühlt."
+      ],
+      "en": [
+        "Gravity Galaxy",
+        "The playable prototype from my master’s thesis. Inspired by Mario Galaxy, it explores how gravity feels on differently shaped planets."
+      ]
+    },
+    "hungry-games": {
+      "de": [
+        "Hungry Games",
+        "Ein Multiplayer-Spiel für die IMI-Showtime: Bis zu 32 Spieler kämpfen als Tiere mit Waffen und Spezialfähigkeiten. Wer die meisten Gegner frisst, gewinnt."
+      ],
+      "en": [
+        "Hungry Games",
+        "A multiplayer game for the IMI Showtime: up to 32 players fight as animals with weapons and special abilities. Whoever eats the most opponents wins."
+      ]
+    },
+    "my-first-rpg": {
+      "de": [
+        "My First RPG",
+        "Mein Einstieg in die RPG-Entwicklung im Rahmen eines Kurses, mit Level-ups, Power-ups und Levelübergängen."
+      ],
+      "en": [
+        "My First RPG",
+        "My entry into RPG development through a course, with level-ups, power-ups and level transitions."
+      ]
+    },
+    "tank-raider": {
+      "de": [
+        "Tank Raider",
+        "Ein Action-Spiel, in dem du mit einem Panzer gegen feindliche Panzer und seltsame Kreaturen kämpfst. Zufällig generierte Level machen jede Runde anders."
+      ],
+      "en": [
+        "Tank Raider",
+        "An action game where you fight enemy tanks and strange creatures. Randomly generated levels make every run different."
+      ]
+    },
+    "animals": {
+      "de": [
+        "Animals",
+        "Teil meiner Bachelorarbeit über Spiele-KI: Die Tiere haben Sichtfeld, Geruchssinn und Hunger und passen ihr Verhalten an ihren Zustand und sogar an den Wind an."
+      ],
+      "en": [
+        "Animals",
+        "Part of my bachelor’s thesis on game AI: the animals have sight, smell and hunger, and adapt their behaviour to how they feel and even to the wind."
+      ]
+    }
+  },
+  "programming": {
+    "pnp-planner": {
+      "de": [
+        "PnP Planner",
+        "Ein klickbarer Figma-Prototyp zur Planung von Pen-&-Paper-Runden. Von der Idee über die Konzeption bis zum fertigen Prototyp habe ich maßgeblich mitgearbeitet."
+      ],
+      "en": [
+        "PnP Planner",
+        "A clickable Figma prototype for planning tabletop sessions. I played a major part from the idea and concept through to the finished prototype."
+      ]
+    },
+    "spell-dashboard": {
+      "de": [
+        "SPELL Dashboard",
+        "Ein Dashboard, an dem ich am Fraunhofer-Institut mitgearbeitet habe: Widgets visualisieren Sensordaten in Echtzeit und helfen, freiwillige Ersthelfer in Gefahrenlagen zu koordinieren. Die Bilder zeigen frühe Mockups."
+      ],
+      "en": [
+        "SPELL Dashboard",
+        "A dashboard I worked on at the Fraunhofer Institute: widgets visualise sensor data in real time and help coordinate volunteer first responders in emergencies. Images show early mockups."
+      ]
+    },
+    "meine-webseite": {
+      "de": [
+        "Meine Webseite",
+        "Diese Seite, gebaut mit React und Bootstrap, zweisprachig und mit einer persönlichen und einer professionellen Variante."
+      ],
+      "en": [
+        "My Website",
+        "This site, built with React and Bootstrap, bilingual and with both a personal and a professional version."
+      ]
+    },
+    "password-manager": {
+      "de": [
+        "Password Manager",
+        "Eine Webanwendung zur sicheren Verwaltung von Passwörtern mit Verschlüsselung, Angular im Frontend und Firebase als Datenbank."
+      ],
+      "en": [
+        "Password Manager",
+        "A web app for managing passwords securely, with encryption, an Angular frontend and Firebase as the database."
+      ]
+    },
+    "drum-kit": {
+      "de": [
+        "Drum Kit",
+        "Ein Schlagzeug im Browser: Sounds per Klick oder Tastatur spielen und eigene Beats ausprobieren."
+      ],
+      "en": [
+        "Drum Kit",
+        "A drum kit in the browser: play sounds by click or keyboard and try out your own beats."
+      ]
+    },
+    "tindog": {
+      "de": [
+        "TinDog",
+        "Eine Übungsseite für mein Frontend-Handwerk, komplett in HTML und CSS ohne Frameworks, mit Fokus auf sauberem Code."
+      ],
+      "en": [
+        "TinDog",
+        "A practice site for my frontend craft, built entirely in HTML and CSS without frameworks, with a focus on clean code."
+      ]
+    },
+    "family-tracker": {
+      "de": [
+        "Family Tracker",
+        "Eine Web-App, die besuchte Länder auf einer Weltkarte markiert, mit mehreren Profilen und dauerhafter Speicherung. Gebaut mit Node.js und PostgreSQL."
+      ],
+      "en": [
+        "Family Tracker",
+        "A web app that marks visited countries on a world map, with multiple profiles and persistent storage. Built with Node.js and PostgreSQL."
+      ]
+    },
+    "druckmanufaktur-stendal": {
+      "de": [
+        "Druckmanufaktur Stendal",
+        "Ein Webseiten-Entwurf für die Druckerei meines Vaters: klare Struktur für Leistungen, Abschlussarbeiten und Öffnungszeiten, kräftige Typografie und ein direkter Draht per Telefon oder E-Mail."
+      ],
+      "en": [
+        "Druckmanufaktur Stendal",
+        "A website concept for my father’s print shop: a clear structure for services, thesis binding and opening hours, bold typography and a direct line by phone or email."
+      ]
+    }
+  },
+  "pnp": {
+    "vier-meere-eigene-wege": {
+      "de": [
+        "Vier Meere, eigene Wege",
+        "Die Leseseite unserer Piraten-Kampagne: Seekarte, Schiff mit Posten, Chronik und Steckbriefe der Crew, die beim Öffnen wie frisch angeschlagene Fahndungsplakate an die Wand klatschen. Jede Sitzung schreibt die Seite weiter."
+      ],
+      "en": [
+        "Four Seas, Our Own Ways",
+        "The reader page for our pirate campaign: sea chart, ship with crew posts, chronicle and wanted posters that slap onto the wall as you open the page. Every session extends it."
+      ]
+    },
+    "die-winterkonigin": {
+      "de": [
+        "Die Winterkönigin",
+        "Ein lebendes Kampagnenbuch mit Tag- und Nachtansichten der Orte, Charakterbögen, Register, Zauberverzeichnis und Kalender. Neue Szenen sind markiert, bis man sie gelesen hat."
+      ],
+      "en": [
+        "The Winter Queen",
+        "A living campaign book with day and night views of locations, character sheets, index, spell list and calendar. New scenes stay highlighted until you read them."
+      ]
+    },
+    "runenherrscher": {
+      "de": [
+        "Runenherrscher",
+        "Die Leseseite unserer Runenherrscher-Runde mit Orten, Figurenporträts, Karten zu den Dungeons und einem Archiv aller bisherigen Sitzungen."
+      ],
+      "en": [
+        "Runelords",
+        "The reader page for our Rune Lords group, with locations, character portraits, dungeon maps and an archive of every session so far."
+      ]
+    },
+    "agenten-der-randwache": {
+      "de": [
+        "Agenten der Randwache",
+        "Unsere längste Kampagne als Leseseite: Figuren, Beziehungsnetz und eine Geschichte, die seit Jahren mit der Gruppe wächst."
+      ],
+      "en": [
+        "Agents of the Randwache",
+        "Our longest campaign as a reader page: characters, relationship web and a story that has been growing with the group for years."
+      ]
+    },
+    "detektiv-gute-fee": {
+      "de": [
+        "Es war einmal … Detektiv Gute Fee",
+        "Mein Roman in Arbeit, ein Märchen-Noir: Nach allen Happy Ends ist Märchenland satt und langweilig, bis die Gute Fee, inzwischen eine griesgrämige, zigarrerauchende Detektivin, ihren ersten echten Fall bekommt. Ernst im Kern, ulkig im Drumherum."
+      ],
+      "en": [
+        "Once Upon a Time … Detective Fairy Godmother",
+        "My novel in progress, a fairy-tale noir: after all the happy endings, Fairyland is content and dull, until the Good Fairy, now a grumpy cigar-smoking detective, gets her first real case. Serious at heart, funny around the edges."
+      ]
+    }
+  }
+}

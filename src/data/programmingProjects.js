@@ -9,10 +9,16 @@ import PWM2 from '../assets/images/programming/PWM2.png';
 import DrumKit from '../assets/images/programming/DrumKit.jpg';
 import MeineWebseite from '../assets/images/programming/MeineWebseite.jpg';
 import FamilyTracker from '../assets/images/programming/FamilyTracker.jpg';
+import Druckmanufaktur from '../assets/images/programming/Druckmanufaktur.jpg';
 
 
 
 export const programmingProjects = [
+    {
+        title: "Druckmanufaktur Stendal",
+        description: "Webseiten-Entwurf für die Druckerei meines Vaters.",
+        image: Druckmanufaktur
+    },
     {
         title: "PnP Planner",
         description: "Ein interaktiver Figma-Prototyp zur Planung und Verwaltung von Pen-&-Paper-Runden. Ich war von der Ideenfindung über die Konzeption bis hin zur finalen Umsetzung des Prototyps maßgeblich beteiligt.",

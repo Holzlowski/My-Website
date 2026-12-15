@@ -10,6 +10,7 @@ import {
 import WestriaPage from './pages/Westria/WestriaPage';
 import PortfolioPage from './pages/PortfolioPage';
 import ProHome from './pro/ProHome';
+import PenAndPaperPage from './pages/PenAndPaperPage';
 import './App.css';
 
 function ScrollToTop() {
@@ -65,6 +66,7 @@ function App() {
           <Route path="/3D-Design" element={
             <PortfolioPage category="threeDProjects" translationKey="3d" />
           } />
+          <Route path="/Pen-and-Paper" element={<PenAndPaperPage />} />
           <Route path="/westria" element={<WestriaPage />} />
         </Route>
       </Routes>

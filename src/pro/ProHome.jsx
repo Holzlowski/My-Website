@@ -2,16 +2,23 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { SOCIAL_LINKS } from '../constants';
 import proCopy from './proCopy';
-import ReaderDemo from './ReaderDemo';
+import CrewPosters from '../components/CrewPosters/CrewPosters';
 import avatar from '../assets/images/portrait-pro.jpg';
 import spell from '../assets/images/programming/SpellDashboard1.jpg';
 import pwm from '../assets/images/programming/PWM1.png';
-import arkmon from '../assets/images/gameDevelopment/Arkmon Logo.jpg';
+import arkmon from '../assets/images/gameDevelopment/arkmon/kampf.jpg';
+import druck from '../assets/images/programming/Druckmanufaktur.jpg';
 import pnp from '../assets/images/programming/PnPPlaner.jpg';
+import fee from '../assets/images/penAndPaper/gute-fee.jpg';
+import opBanner from '../assets/images/penAndPaper/op-banner.jpg';
+import winter from '../assets/images/penAndPaper/winterkoenigin.jpg';
+import runen from '../assets/images/penAndPaper/runenherrscher.jpg';
+import randwache from '../assets/images/digitalArt/RandwachenTruppe.jpg';
 import './ProHome.css';
 
 const MAIL = 'holzlowski@gmail.com';
-const workImages = [spell, pwm, arkmon, pnp];
+const workImages = [spell, pwm, arkmon, druck, pnp, fee];
+const looks = [opBanner, winter, runen, randwache];
 const stack = ['TypeScript', 'Angular', 'React', 'Node.js', 'Firebase', 'Unity · C#', 'PyTorch', 'Figma', 'Blender'];
 
 export default function ProHome() {
@@ -101,6 +108,24 @@ export default function ProHome() {
           </div>
         </section>
 
+        <section className="pro-section pro-nda">
+          <div className="pro-wrap">
+            <p className="pro-kicker">{c.nda.kicker}</p>
+            <h2 className="pro-h2">{c.nda.title}</h2>
+            <p className="pro-lead">{c.nda.lead}</p>
+            <div className="pro-nda-grid">
+              {c.nda.items.map(n => (
+                <article key={n.title} className="pro-nda-card">
+                  <span className="pro-tag">{n.tag}</span>
+                  <h3>{n.title}</h3>
+                  <p>{n.text}</p>
+                  <ul>{n.stack.map(s => <li key={s}>{s}</li>)}</ul>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section id="leseseiten" className="pro-section pro-reader">
           <div className="pro-wrap pro-reader-grid">
             <div>
@@ -115,9 +140,16 @@ export default function ProHome() {
                 {c.reader.features.map(([t, d]) => <li key={t}><strong>{t}</strong><span>{d}</span></li>)}
               </ul>
             </div>
-            <div>
-              <ReaderDemo demo={c.reader.demo} />
+            <div className="pro-showcase">
+              <div className="pro-stage" style={{ backgroundImage: `url(${opBanner})` }}>
+                <CrewPosters replayLabel={c.reader.showcase.replay} />
+              </div>
               <p className="pro-note">{c.reader.note}</p>
+              <p className="pro-looks-title">{c.reader.showcase.looks}</p>
+              <div className="pro-looks">
+                {looks.map((src, i) => <img key={src} src={src} alt="" loading="lazy" className={`pro-look-${i}`} />)}
+              </div>
+              <Link to="/Pen-and-Paper" className="pro-more light">{c.reader.showcase.more}</Link>
             </div>
           </div>
         </section>
