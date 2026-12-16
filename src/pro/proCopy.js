@@ -29,7 +29,7 @@ const proCopy = {
       all: 'Alle Projekte',
       items: [
         { tag: 'Teamprojekt · Fraunhofer FOKUS', title: 'SPELL Dashboard', text: 'Widget-basiertes Dashboard zur Visualisierung von Sensordaten und zur Koordination freiwilliger Ersthelfer. Ich habe an der Oberfläche mitgearbeitet; die Bilder zeigen frühe Mockups.', to: '/Programming' },
-        { tag: 'Eigenes Projekt · Angular', title: 'Password Manager', text: 'Verschlüsselte Passwortverwaltung mit Angular-Frontend und Firebase.', to: '/Programming' },
+        { tag: 'Plugin-Entwicklung · JavaScript', title: 'Erweiterungen für Foundry VTT', text: 'Plugins für eine bestehende Web-Plattform: Echtzeit-Synchronisation per WebSocket, Automatisierung über Event-Hooks, Animationen mit Audio und Datenmigration. Im laufenden Einsatz.', to: '/Pen-and-Paper' },
         { tag: 'Eigenes Spiel · Unity', title: 'Arkmon', text: 'Monster-RPG mit taktischen Kämpfen auf einem Raster, verzweigten Dialogen und Attacken, die das Spielfeld verändern. In Entwicklung.', to: '/Game-Development' },
         { tag: 'Webseite · Familienbetrieb', title: 'Druckmanufaktur Stendal', text: 'Neuer Webauftritt für die Druckerei meines Vaters: Produkte, Veredelungen und ein klarer Weg zur Anfrage. Ruhig, warm und mobil gut lesbar.', to: '/Programming' },
         { tag: 'Buchgestaltung · Auftrag', title: 'Mit Volldampf durch die Ligen', text: 'Satz und Gestaltung einer Fußball-Chronik mit rund 260 Seiten: Zeitungsausschnitte, Fotos, Statistiken und Karten, druckfertig aufbereitet.', to: '/DigitalArt' },
@@ -108,7 +108,7 @@ const proCopy = {
       all: 'All projects',
       items: [
         { tag: 'Team project · Fraunhofer FOKUS', title: 'SPELL Dashboard', text: 'Widget-based dashboard for visualising sensor data and coordinating volunteer first responders. I contributed to the interface; images show early mockups.', to: '/Programming' },
-        { tag: 'Own project · Angular', title: 'Password Manager', text: 'Encrypted password management with an Angular frontend and Firebase.', to: '/Programming' },
+        { tag: 'Plugin development · JavaScript', title: 'Extensions for Foundry VTT', text: 'Plugins for an existing web platform: real-time sync over WebSocket, automation via event hooks, animation with audio and data migration. In active use.', to: '/Pen-and-Paper' },
         { tag: 'Own game · Unity', title: 'Arkmon', text: 'Monster RPG with tactical grid battles, branching dialogue and attacks that reshape the battlefield. In development.', to: '/Game-Development' },
         { tag: 'Website · Family business', title: 'Druckmanufaktur Stendal', text: 'New website for my father’s print shop: products, finishes and a clear path to a quote. Calm, warm and easy to read on mobile.', to: '/Programming' },
         { tag: 'Book design · Client work', title: 'Full Steam Through the Leagues', text: 'Typesetting and design of a 260-page football chronicle: newspaper clippings, photos, statistics and maps, made print-ready.', to: '/DigitalArt' },

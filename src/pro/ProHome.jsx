@@ -7,7 +7,7 @@ import { getMail, legalComplete } from '../legal/legalData';
 import CrewPosters from '../components/CrewPosters/CrewPosters';
 import avatar from '../assets/images/portrait-pro.jpg';
 import spell from '../assets/images/programming/SpellDashboard1.webp';
-import pwm from '../assets/images/programming/PWM1.webp';
+import plugins from '../assets/images/programming/foundry-plugins.webp';
 import arkmon from '../assets/images/gameDevelopment/Arkmon Logo.jpg';
 import druck from '../assets/images/programming/Druckmanufaktur.jpg';
 import buch from '../assets/images/digitalArt/FussballBuch.webp';
@@ -20,7 +20,7 @@ import lookRunen from '../assets/images/penAndPaper/look-runen-wald.webp';
 import lookSot from '../assets/images/penAndPaper/look-sot-bruecke.webp';
 import './ProHome.css';
 
-const workImages = [spell, pwm, arkmon, druck, buch, fee];
+const workImages = [spell, plugins, arkmon, druck, buch, fee];
 const looks = [lookOp, lookWinter, lookRunen, lookSot];
 const stack = ['TypeScript', 'Angular', 'React', 'Node.js', 'Firebase', 'Unity · C#', 'PyTorch', 'Figma', 'Blender'];
 
