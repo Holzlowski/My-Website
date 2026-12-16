@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/My-Website/static/css/main.afc2bcf0.css",
-    "main.js": "/My-Website/static/js/main.0104b2a0.js",
+    "main.css": "/My-Website/static/css/main.be9eb851.css",
+    "main.js": "/My-Website/static/js/main.f21b05a4.js",
     "static/media/Belkau_unbearbeitet.webp": "/My-Website/static/media/Belkau_unbearbeitet.b6ee998c8659c617dc67.webp",
     "static/media/Belkau_bearbeitet.webp": "/My-Website/static/media/Belkau_bearbeitet.c17586c9619f52032151.webp",
     "static/media/winterkoenigin.webp": "/My-Website/static/media/winterkoenigin.d0c4fe95c027474c1f73.webp",
@@ -104,6 +104,7 @@
     "static/media/PWM1.webp": "/My-Website/static/media/PWM1.5126d3a7937696b80bd5.webp",
     "static/media/Apfel.jpg": "/My-Website/static/media/Apfel.ccdb4d5580cd62053573.jpg",
     "static/media/Wüste_Vordergrund.webp": "/My-Website/static/media/Wüste_Vordergrund.3c386f3bfba6bd6179fc.webp",
+    "static/media/foundry-plugins.webp": "/My-Website/static/media/foundry-plugins.299a4952e5fad976f829.webp",
     "static/media/HungryGames.webp": "/My-Website/static/media/HungryGames.83bffb61af00c4ff3381.webp",
     "static/media/PlanetB.jpg": "/My-Website/static/media/PlanetB.2dc62fac98031318c5dd.jpg",
     "static/media/look-op-deck.webp": "/My-Website/static/media/look-op-deck.8063691efc705a1c4375.webp",
@@ -115,11 +116,11 @@
     "static/media/PnPPlaner.jpg": "/My-Website/static/media/PnPPlaner.62f20110690873f47d1a.jpg",
     "static/media/JellyGhosts.jpg": "/My-Website/static/media/JellyGhosts.73241aa54e82a5343673.jpg",
     "index.html": "/My-Website/index.html",
-    "main.afc2bcf0.css.map": "/My-Website/static/css/main.afc2bcf0.css.map",
-    "main.0104b2a0.js.map": "/My-Website/static/js/main.0104b2a0.js.map"
+    "main.be9eb851.css.map": "/My-Website/static/css/main.be9eb851.css.map",
+    "main.f21b05a4.js.map": "/My-Website/static/js/main.f21b05a4.js.map"
   },
   "entrypoints": [
-    "static/css/main.afc2bcf0.css",
-    "static/js/main.0104b2a0.js"
+    "static/css/main.be9eb851.css",
+    "static/js/main.f21b05a4.js"
   ]
 }
