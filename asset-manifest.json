@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/My-Website/static/css/main.afc2bcf0.css",
-    "main.js": "/My-Website/static/js/main.a1a9298d.js",
+    "main.js": "/My-Website/static/js/main.0104b2a0.js",
     "static/media/Belkau_unbearbeitet.webp": "/My-Website/static/media/Belkau_unbearbeitet.b6ee998c8659c617dc67.webp",
     "static/media/Belkau_bearbeitet.webp": "/My-Website/static/media/Belkau_bearbeitet.c17586c9619f52032151.webp",
     "static/media/winterkoenigin.webp": "/My-Website/static/media/winterkoenigin.d0c4fe95c027474c1f73.webp",
@@ -30,6 +30,7 @@
     "static/media/beschwoerung.jpg": "/My-Website/static/media/beschwoerung.b206637dd14296eac295.jpg",
     "static/media/hauptmenue.jpg": "/My-Website/static/media/hauptmenue.0ef1cadea08abbb2a704.jpg",
     "static/media/op-east-blue.jpg": "/My-Website/static/media/op-east-blue.a1637feaf666c8862f20.jpg",
+    "static/media/look-runen-wald.webp": "/My-Website/static/media/look-runen-wald.c8f95cd341aa52707625.webp",
     "static/media/MeineWebseite.jpg": "/My-Website/static/media/MeineWebseite.2e714285c3f695f021ef.jpg",
     "static/media/Tango3.jpg": "/My-Website/static/media/Tango3.29b9139234d12b245013.jpg",
     "static/media/CouldItBeMoreUnreal.webp": "/My-Website/static/media/CouldItBeMoreUnreal.3d85d4747ce4d9b48e21.webp",
@@ -37,6 +38,7 @@
     "static/media/arkanmeisterin.jpg": "/My-Website/static/media/arkanmeisterin.60317605757ab7d23c8f.jpg",
     "static/media/Tango2.jpg": "/My-Website/static/media/Tango2.7283ae056ee474dd89d0.jpg",
     "static/media/TacoTuesday.jpg": "/My-Website/static/media/TacoTuesday.1410b891233640e3d158.jpg",
+    "static/media/look-sot-bruecke.webp": "/My-Website/static/media/look-sot-bruecke.ef97d318f5034970346a.webp",
     "static/media/FussballBuch.webp": "/My-Website/static/media/FussballBuch.7e42faf89c8866badd62.webp",
     "static/media/foundry-module.jpg": "/My-Website/static/media/foundry-module.bd6bd33efaa4356bed11.jpg",
     "static/media/Kamehaus2.jpg": "/My-Website/static/media/Kamehaus2.2ca4b19a25793ba1a7e6.jpg",
@@ -67,6 +69,7 @@
     "static/media/Donut.jpg": "/My-Website/static/media/Donut.9d10ff62bda450e76c4b.jpg",
     "static/media/Tango.webp": "/My-Website/static/media/Tango.045a2d24aaabbb6def3a.webp",
     "static/media/Bäumchen.webp": "/My-Website/static/media/Bäumchen.bf98961d823f33af5d26.webp",
+    "static/media/look-winter-feuer.webp": "/My-Website/static/media/look-winter-feuer.75b145d670ae7c1e8f5a.webp",
     "static/media/GravityGalaxy.jpg": "/My-Website/static/media/GravityGalaxy.23b7ba1b117e79cfbdc3.jpg",
     "static/media/SpiritOfSkap.webp": "/My-Website/static/media/SpiritOfSkap.5342122efe1196ef69a0.webp",
     "static/media/Wald2.webp": "/My-Website/static/media/Wald2.d43c9c17e3c94a8cc178.webp",
@@ -103,6 +106,7 @@
     "static/media/Wüste_Vordergrund.webp": "/My-Website/static/media/Wüste_Vordergrund.3c386f3bfba6bd6179fc.webp",
     "static/media/HungryGames.webp": "/My-Website/static/media/HungryGames.83bffb61af00c4ff3381.webp",
     "static/media/PlanetB.jpg": "/My-Website/static/media/PlanetB.2dc62fac98031318c5dd.jpg",
+    "static/media/look-op-deck.webp": "/My-Website/static/media/look-op-deck.8063691efc705a1c4375.webp",
     "static/media/Djagami.webp": "/My-Website/static/media/Djagami.d8b47646b3b1bce85fce.webp",
     "static/media/Murmeln.jpg": "/My-Website/static/media/Murmeln.a82f8bdb31be63309c1f.jpg",
     "static/media/little Shag.jpg": "/My-Website/static/media/little Shag.c86d0c6f8c9d847b6444.jpg",
@@ -112,10 +116,10 @@
     "static/media/JellyGhosts.jpg": "/My-Website/static/media/JellyGhosts.73241aa54e82a5343673.jpg",
     "index.html": "/My-Website/index.html",
     "main.afc2bcf0.css.map": "/My-Website/static/css/main.afc2bcf0.css.map",
-    "main.a1a9298d.js.map": "/My-Website/static/js/main.a1a9298d.js.map"
+    "main.0104b2a0.js.map": "/My-Website/static/js/main.0104b2a0.js.map"
   },
   "entrypoints": [
     "static/css/main.afc2bcf0.css",
-    "static/js/main.a1a9298d.js"
+    "static/js/main.0104b2a0.js"
   ]
 }
