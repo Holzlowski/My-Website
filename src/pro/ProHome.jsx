@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { SOCIAL_LINKS } from '../constants';
@@ -25,6 +26,17 @@ export default function ProHome() {
   const { i18n } = useTranslation();
   const lang = i18n.language?.startsWith('en') ? 'en' : 'de';
   const c = proCopy[lang];
+
+  // Ohne Maus (Handy, Tablet): Projektbild wird farbig, sobald es mittig im Bild ist
+  useEffect(() => {
+    if (!window.matchMedia('(hover: none)').matches || !('IntersectionObserver' in window)) return undefined;
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.target.classList.toggle('is-lit', e.isIntersecting)),
+      { rootMargin: '-35% 0px -35% 0px' }
+    );
+    document.querySelectorAll('.pro-case').forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, [lang]);
 
   return (
     <div className="pro">

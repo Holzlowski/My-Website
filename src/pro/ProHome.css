@@ -108,8 +108,14 @@
 .pro-more.light { display: inline-block; margin-top: 16px; color: #e7c891; }
 .pro-case-img { aspect-ratio: 16 / 9; overflow: hidden; background: #e8e4da; }
 .pro-case-1 .pro-case-img, .pro-case-2 .pro-case-img { aspect-ratio: 4 / 3; }
-.pro-case-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.pro-case-img { position: relative; }
+.pro-case-img img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05) brightness(1.05); transition: transform .5s, filter .45s; }
+/* Grünton über allen Projektbildern, echte Farben bei Hover bzw. auf dem Handy im Blick */
+.pro-case-img::after { content: ""; position: absolute; inset: 0; background: #2f6a4c; mix-blend-mode: color; opacity: .75; transition: opacity .45s; pointer-events: none; }
+.pro-case:hover .pro-case-img img, .pro-case.is-lit .pro-case-img img, .pro-case:focus-visible .pro-case-img img { filter: none; }
+.pro-case:hover .pro-case-img::after, .pro-case.is-lit .pro-case-img::after, .pro-case:focus-visible .pro-case-img::after { opacity: 0; }
 .pro-case:hover .pro-case-img img { transform: scale(1.04); }
+@media (prefers-reduced-motion: reduce) { .pro-case-img img, .pro-case-img::after { transition: none; } }
 .pro-case-body { padding: 24px 26px 28px; }
 .pro-tag { font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--green); }
 .pro-case h3 { font-size: 1.3rem; margin: 8px 0; }
