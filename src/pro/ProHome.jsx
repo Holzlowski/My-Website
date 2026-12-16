@@ -13,13 +13,15 @@ import druck from '../assets/images/programming/Druckmanufaktur.jpg';
 import buch from '../assets/images/digitalArt/FussballBuch.webp';
 import fee from '../assets/images/penAndPaper/gute-fee.jpg';
 import opBanner from '../assets/images/penAndPaper/op-banner.jpg';
-import winter from '../assets/images/penAndPaper/winterkoenigin.webp';
-import runen from '../assets/images/penAndPaper/runenherrscher.webp';
-import randwache from '../assets/images/digitalArt/RandwachenTruppe.webp';
+// Kampagnen-Looks: alles Reise-Momente im Abendlicht, damit die Reihe zusammenpasst
+import lookOp from '../assets/images/penAndPaper/look-op-deck.webp';
+import lookWinter from '../assets/images/penAndPaper/look-winter-feuer.webp';
+import lookRunen from '../assets/images/penAndPaper/look-runen-wald.webp';
+import lookSot from '../assets/images/penAndPaper/look-sot-bruecke.webp';
 import './ProHome.css';
 
 const workImages = [spell, pwm, arkmon, druck, buch, fee];
-const looks = [opBanner, winter, runen, randwache];
+const looks = [lookOp, lookWinter, lookRunen, lookSot];
 const stack = ['TypeScript', 'Angular', 'React', 'Node.js', 'Firebase', 'Unity · C#', 'PyTorch', 'Figma', 'Blender'];
 
 export default function ProHome() {
